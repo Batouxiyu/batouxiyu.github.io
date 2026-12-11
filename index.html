@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Gaétan Roger | Portfolio</title>
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body> 
+        <header>
+            <nav>
+               <a href="#accueil" class="logo">GAÉTAN ROGER</a>
+               <div class="navigation">
+                <a href="#projets">Projets</a>
+                <a href="#apropos">À propos</a>
+                <a href="#contact">Contact</a>
+               </div> 
+            </nav>
+        </header>
+
+        <main>
+            <section id="accueil" class="hero">
+                <p class="surtitre">GAME DESIGN & GAME PROGRAMMING</p>
+                <h1>Imaginer des mondes.<br>Leur donner vie.</h1>
+                <p class="introduction">Passionné de jeux vidéo, je découvre le développement sur Unity avec l'ambition de créer mes propres univers et expériences interactives.</p>
+            </section>
+
+            <section id="projets">
+                <h2>Mes projets</h2>
+                <p>Mes réalisations et projets en développement</p>
+
+                    <!--
+                    <article class="carte-projet">
+                        <p class="technologies">Unity . C#</p>
+                        <h3>Rogue Like 2D</h3>
+                        <p class="statut-projet">En cours de développement.</p>
+                        <p>Projet d'apprentissage Unity en 2D.</p>
+                    </article>
+                    -->
+
+                    <div class="grille-projets">
+
+                        <!-- 01 LA CRYPTE PERDUE -->
+
+                        <article class="carte-projet">
+
+                            <div class="entete-carte-projet">
+
+                                <span class="numero-projet">01</span>
+
+                                <svg class="icone-projet"
+                                     viewBox="0 0 48 48"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.8"
+                                     stroke-linecap="round"
+                                     stroke-linejoin="round"
+                                     aria-hidden="true">
+
+                                     <path d="M19 9 V6 A5 5 0 0 1 29 6 V9"/>
+                                     <path d="M16 10 H32 L35 16 H13 Z"/>
+                                     <path d="M15 16 L11 38 H37 L33 16"/>
+                                     <path d="M11 38 L9 43 H39 L37 38 Z"/>
+                                     <path d="M18 17 L16 37 M30 17 L32 37"/>
+
+                                     <path class="flamme-lanterne"
+                                            d="M24 21 C27 27 31 29 28 33
+                                               C26 37 19 36 19 31
+                                               C19 27 23 27 24 21 Z"/>
+                        
+                                </svg>
+
+                            </div>
+
+                            <p class="technologies">GAME DESIGN · HORREUR</p>
+
+                            <h3>La Crypte perdue</h3>
+
+                            <p class="statut-projet">
+                                Projet personnel - Conception
+                            </p>
+
+                            <p class="description-carte-projet">
+                                Conception d'une expérience d'exploration et 
+                                d'horreur psychologique d'inspiration Lovecraftienne,
+                                mêlant énigmes, perte de repères et gestion de la lucidité.
+                            </p>
+
+                            <a href="la-crypte-perdue.html" class="lien-carte-projet">
+                                Dévouvrir le projet &rarr;
+                            </a>
+                            
+                        </article>
+
+                        <!-- 02 ROCKET GAME -->
+
+                        <article class="carte-projet">
+
+                            <div class="entete-carte-projet">
+
+                                <span class="numero-projet">02</span>
+
+                                <svg class="icone-projet"
+                                     viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.5"
+                                     stroke-linecap="round"
+                                     stroke-linejoin="round"
+                                     aria-hidden="true">
+
+                                     <path d="M4.5 16.5 C3 18 2.5 21.5 2.5 21.5 S6 21 7.5 19.5"/>
+
+                                     <path d="M12 15 L9 12
+                                              A22 22 0 0 1 11 8
+                                              A13 13 0 0 1 22 2
+                                              A13 13 0 0 1 16 13
+                                              A22 22 0 0 1 12 15 Z"/>
+
+                                     <path d="M9 12 H4 L2 16
+                                              L8 17 L12 21
+                                              L16 19 V13"/>  
+
+                                     <circle cx="16" cy="8" r="2"/>
+                                    
+                                </svg>
+
+                            </div>
+
+                            <p class="technologies">UNITY · C# · 2D </p>
+
+                            <h3>Rocket Game</h3>
+
+                            <p class="statut-projet">
+                                Projet d'apprentissage
+                            </p>
+
+                            <p class="description-carte-projet">
+                                Développement et personnalisation d'un jeu spatial
+                                en deux dimensions, avec expérimentation des effets
+                                de particules et des mécaniques de score.
+                            </p>
+
+                            <a href="rocket-game.html" class="lien-carte-projet">
+                                Découvrir le projet &rarr;
+                            </a>
+
+                        </article>
+
+                        <!-- 03 — ROLL A BALL -->
+
+                        <article class="carte-projet">
+
+                            <div class="entete-carte-projet">
+
+                                <span class="numero-projet">03</span>
+
+                                <svg class="icone-projet"
+                                     viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.5"
+                                     stroke-linecap="round"
+                                     stroke-linejoin="round"
+                                     aria-hidden="true">
+
+                                     <path d="M6 6 H18
+                                              C20 6 21 8 21.5 11
+                                              L22 16
+                                              C22.5 20 19 21 17 18
+                                              L15 15 H9 L7 18
+                                              C5 21 1.5 20 2 16
+                                              L2.5 11
+                                              C3 8 4 6 6 6 Z"/>
+
+                                     <path d="M7 9 V15 M4 12 H10"/>
+
+                                     <circle cx="16" cy="10" r="0.8"/>
+                                     <circle cx="19" cy="13" r="0.8"/>
+
+                                </svg>
+
+                    </div>
+
+                    <p class="technologies">UNITY · C# · 3D</p>
+
+                    <h3>Roll a Ball</h3>
+
+                    <p class="statut-projet">
+                        Projet d'apprentissage
+                    </p>
+
+                    <p class="description-carte-projet">
+                        Découverte des fondamentaux du développement
+                        de jeux vidéo en trois dimensions à travers
+                        la physique, les interactions et les conditions
+                        de victoire et de défaite.
+                    </p>
+
+                    <a href="roll-a-ball.html" class="lien-carte-projet">
+                        Découvrir le projet &rarr;
+                    </a>
+
+                </article>
+
+                <!-- 04 — RAFLETEMPSENSOR -->
+
+                <article class="carte-projet">
+
+                    <div class="entete-carte-projet">
+
+                        <span class="numero-projet">04</span>
+
+                            <svg class="icone-projet"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.5"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true">
+
+                                <path d="M12 2 V22
+                                         L19 15 L5 5
+                                         M12 2 L19 9 L5 19"/>
+
+                            </svg>
+
+                    </div>
+
+                    <p class="technologies">C++ · ESP32 · BLE</p>
+
+                    <h3>RafleTempSensor</h3>
+
+                    <p class="statut-projet">
+                        Projet scolaire — BTS
+                    </p>
+
+                    <p class="description-carte-projet">
+                        Développement d'un prototype de communication
+                        sans fil entre appareils ESP32 dans le cadre
+                        d'un projet collectif de surveillance thermique.
+                    </p>
+
+                    <a href="rafle-temp.html" class="lien-carte-projet">
+                        Découvrir le projet &rarr;
+                    </a>
+
+    </article>
+
+</div>
+
+            </section>
+
+            <section id="apropos">
+
+                <p class="surtitre">DERRIÈRE LES PROJETS</p>
+
+                <h2>À propos de moi</h2>
+
+                <div class="presentation-personnelle">
+
+                    <h3>De l'informatique à la création de mondes.</h3>
+
+                    <p>
+                        Passionné de jeux vidéo depuis mon enfance, j'ai progressivement
+                        développé un intérêt pour les univers qu'ils proposent, les 
+                        histoires qu'ils racontent et les émotions qu'ils permettent de transmettre.
+                    </p>
+
+                    <p>
+                        Mon parcours en informatique, notamment à travers mon BTS CIEL ER, 
+                        m'a permis de découvrir différentes facettes de la programmation, de la
+                        communication entre les systèmes et de la résolution de problématiques 
+                        techniques. J'y ai particulièrement apprécié les phases de recherche, 
+                        d'expérimentation et de compréhension nécessaires à la réalisation d'un projet.
+                    </p>
+
+                    <p>
+                        C'est en découvrant la possibilité d'associer mes connaissances
+                        en informatique à ma passion pour les jeux vidéo que j'ai commencé
+                        à envisager leur création comme une véritable orientation 
+                        professionnelle.
+                    </p>
+
+                    <p>
+                        J'ai alors entrepris d'apprendre le développement de jeux vidéo
+                        en autonomie, principalement à travers Unity et le langage C#. 
+                        Les différents projets présentés dans ce portfolio témoignent
+                        de cette démarche d'apprentissage et de mon envie d'explorer de 
+                        nouvelles possibilités.
+                    </p>
+
+                    <p>
+                        Au-delà de leur dimension technique, je considère les jeux vidéo
+                        comme un moyen d'expression capable de transmettre des émotions, de 
+                        susciter des interrogations et de proposer des expériences que le
+                        joueur peut véritablement s'approprier.
+                    </p>
+
+                </div>
+
+                <!--PARCOURS-->
+
+                <div class="bloc-apropos">
+
+                    <p class="surtitre">MON ÉVOLUTION</p>
+
+                    <h3 class="titre-apropos">Mon parcours</h3>
+
+                    <div class="grille-parcours">
+
+                        <!--FORMATIONS-->
+
+                        <div class="colonne-parcours">
+
+                            <h4>Formations</h4>
+
+                            <ol class="frise-parcours">
+
+                                <li class="etape-parcours">
+
+                                    <p class="date-parcours">2026 - En cours</p>
+
+                                    <h5>Bachelor ASRC</h5>
+
+                                    <p class="specialite-parcours">
+                                        Administrateur Systèmes, Réseaux et Cybersécurité
+                                    </p>
+
+                                    <p class="lieu-parcours">ESN81 - Castres</p>
+
+                                    <p>
+                                        Approfondissement des connaissances en
+                                        Administrateur Systèmes, Réseaux et Cybersécurité
+                                    </p>
+
+                                </li>
+
+                                <li class="etape-parcours">
+
+                                    <p class="date-parcours">2023 - 2025</p>
+
+                                    <h5>BTS CIEL ER</h5>
+
+                                    <p class="specialite-parcours">
+                                        Cybersécurité, Informatique et Réseaux, Électronique
+                                        - Option Électronique et réseaux.
+                                    </p>
+
+                                    <p class="lieu-parcours">
+                                        Lycée Louis Rascol - Albi
+                                    </p>
+
+                                    <p>
+                                        Approfondissement de la programmation, des systèmes 
+                                        communicants et de la réalisation de projets techniques
+                                        en équipe.
+                                    </p>
+
+                                    <a href="rafle-temp.html" class="lien-parcours">
+                                        Découvrir mon projet de BTS &rarr;
+                                    </a>
+
+                                </li>
+
+                                <li class="etape-parcours">
+
+                                    <p class="date-parcours">2020 - 2023</p>
+
+                                    <h5>BAC PRO Systèmes Numériques</h5>
+
+                                    <p class="specialite-parcours">
+                                        Option Réseaux Informatiques et Systèmes Communicants (RISC)
+                                    </p>
+
+                                    <p class="lieu-parcours">
+                                        Lycée Louis Rascol - Albi
+                                    </p>
+
+                                    <p>
+                                        Acquisition des fondamentaux de l'informatique, 
+                                        des réseaux, des systèmes communicants et du 
+                                        diagnostic technique.
+                                    </p>
+
+                                </li>
+
+                            </ol>
+
+                        </div>
+
+                        <!-- EXPÉRIENCES PROFESSIONNELLES-->
+
+                        <div class="colonne-parcours">
+
+                            <h4>Expériences professionnelles</h4>
+
+                            <ol class="frise-parcours">
+
+                                <li class="etape-parcours">
+
+                                    <p class="date-parcours">
+                                        Septembre - Octobre 2026
+                                    </p>
+
+                                    <h5>Administrateur systèmes et réseaux en alternance</h5>
+
+                                    <p class="lieu-parcours">
+                                        Acti Group - Blaye-Les-Mines
+                                    </p>
+
+                                    <ul>
+                                        <li>Dépannage et assistance aux utilisateurs</li>
+                                        <li>Mise en place d'un service de ticketing GLPI</li>
+                                    </ul>
+
+                                </li>
+
+                                <li class="etape-parcours">
+
+                                    <p class="date-parcours">
+                                        Juillet 2024 - Août 2026
+                                    </p>
+
+                                    <h5>Vendeur à temps partiel</h5>
+
+                                    <p class="lieu-parcours">
+                                        Maison de la Presse - Albi Madeleine
+                                    </p>
+
+                                    <ul>
+                                        <li>Accueil et accompagnement de la clientèle</li>
+                                        <li>Conseil et vente</li>
+                                        <li>Gestion des encaissements</li>
+                                    </ul>
+
+                                </li>
+
+                                <li class="etape-parcours">
+
+                                    <p class="date-parcours">
+                                        Mai - Juillet 2024
+                                    </p>
+
+                                    <h5>Stagiaire technicien informatique</h5>
+
+                                    <p class="lieu-parcours">
+                                        Occisolis - Albi
+                                    </p>
+
+                                    <ul>
+                                        <li>Recherches en cybersécurité, RGPD et cookies WEB</li>
+                                        <li>Dépannage informatique</li>
+                                        <li>Mise en place d'un réseau virtuel avec Packet Tracer</li>
+                                    </ul>
+
+                                </li>
+
+                                <li class="etape-parcours">
+
+                                    <p class="date-parcours">
+                                        2021 - 2023
+                                    </p>
+
+                                    <h5>Stagiaire technicien</h5>
+
+                                    <p class="lieu-parcours">
+                                        Electronique Service - Puygouzon
+                                    </p>
+
+                                    <ul>
+                                        <li>
+                                            Assistance à l'installation de systèmes 
+                                            de sécurité et d'appareils multimédia
+                                        </li>
+                                        <li>Recherche de pannes</li>
+                                        <li>Dépannage d'appareils multimédia et électroniques</li>
+
+                                    </ul>
+
+                                </li>
+
+                            </ol>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!--COMPÉTENCES-->
+
+                <div class="bloc-apropos">
+
+                    <p class="surtitre">MES CONNAISSANCES  ET MON SAVOIR-FAIRE</p>
+
+                    <h3 class="titre-apropos">Mes compétences</h3>
+
+                    <p class="introduction-competences">
+                        Mon parcours de formation, mes expériences professionnelles
+                        et mes projets personnels m'ont permis de développer mes compétences
+                        techniques, créatives et relationnelles que je souhaite continuer 
+                        à approfondir.
+                    </p>
+
+                    <div class="grille-competences">
+
+                        <article class="carte-competence">
+
+                            <h4>Programmation et Web</h4>
+
+                            <p class="niveau-competence">Bonnes bases</p>
+
+                            <ul class="liste-competences">
+                                <li>C++</li>
+                                <li>C#</li>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                            </ul>
+
+                            <p class="niveau-competence">Notions élémentaires</p>
+
+                            <ul class="liste-competences">
+                                <li>Python</li>
+                            </ul>
+
+                        </article>
+
+                        <article class="carte-competence">
+
+                            <h4>Développement de jeux vidéo</h4>
+
+                            <p class="niveau-competence">
+                                En cours de développement
+                            </p>
+
+                            <ul class="liste-competences">
+                                <li>Unity </li>
+                                <li>Game Design</li>
+                                <li>Level Design</li>
+                                <li>Conception de mécaniques</li>
+                                <li>Création d'univers</li>
+                                <li>Narration interactive</li>
+                            </ul>
+
+                        </article>
+
+                        <article class="carte-competence">
+
+                            <h4>Systèmes et réseaux</h4>
+
+                            <ul class="liste-competences">
+                                <li>NAS</li>
+                                <li>VLAN</li>
+                                <li>Machines virtuelles</li>
+                                <li>Packet Tracer</li>
+                                <li>GLPI</li>
+                                <li>Communication BLE</li>
+                            </ul>
+
+                        </article>
+
+                        <article class="carte-competence">
+
+                            <h4>Cybersécurité et électronique</h4>
+
+                            <ul class="liste-competences">
+                                <li>Connaissances en cybersécurité</li>
+                                <li>Pare-feu</li>
+                                <li>Systèmes de sécurité</li>
+                                <li>Soudure</li>
+                                <li>Diagnostic technique</li>
+                            </ul>
+
+                        </article>
+
+                        <article class="carte-competence">
+
+                            <h4>Compétences relationnelles</h4>
+
+                            <ul class="liste-competences">
+                                <li>Travail en équipe</li>
+                                <li>Communication</li>
+                                <li>Écoute active</li>
+                                <li>Patience</li>
+                                <li>Adaptabilité</li>
+                                <li>Contrôle de soi</li>
+                            </ul>
+
+                        </article>
+
+                        <article class="carte-competence">
+
+                            <h4>Méthodologie de travail</h4>
+
+                            <ul class="liste-competences">
+                                <li>Autonomie</li>
+                                <li>Gestion du temps</li>
+                                <li>Gestion de projet</li>
+                                <li>Polyvalence</li>
+                                <li>Recherche et expérimentation</li>
+                                <li>Résolution de problèmes</li>
+                            </ul>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <!--LANGUES-->
+
+                <div class="bloc-apropos">
+
+                    <h3 class="titre-apropos">Compétences linguistiques</h3>
+
+                    <div class="grille-langues">
+
+                        <article class="carte-langue">
+                            <img class="drapeau-langue"
+                                 src="https://flagcdn.com/fr.svg"
+                                 alt="Drapeau français">
+                            <h4>Français</h4>
+                            <p>Langue maternelle</p>
+                        </article>
+
+                        <article class="carte-langue">
+                            <img class="drapeau-langue"
+                                 src="https://flagcdn.com/gb.svg"
+                                 alt="Drapeau britannique">
+                            <h4>Anglais</h4>
+                            <p>Intermédiaire - B2</p>
+                        </article>
+
+                        <article class="carte-langue">
+                            <img class="drapeau-langue"
+                                 src="https://flagcdn.com/kr.svg"
+                                 alt="Drapeau sud-coréen">
+                            <h4>Coréen</h4>
+                            <p>Début d'apprentissage</p>
+                        </article>
+
+                        <article class="carte-langue">
+                            <img class="drapeau-langue"
+                                 src="https://flagcdn.com/jp.svg"
+                                 alt="Drapeau japonais">                            <h4>Japonais</h4>
+                            <p>Début d'apprentissage</p>
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <!-- AMBITION PERSONNELLE-->
+
+                <div class="ambition-personnelle">
+
+                    <p class="surtitre">MON AMBITION</p>
+
+                    <h3>Imaginer des mondes. Leur donner vie.</h3>
+
+                    <p>
+                        Je souhaite approfondir mes compétences en Game Design
+                        et en Game Programming, découvrir les différentes étapes 
+                        de production d'un jeu vidéo et apprendre à collaborer
+                        avec des personnes partageant cette même passion.
+                    </p>
+
+                    <p>
+                        Mon objectif est de développer progressivement ma capacité
+                        à transformer une idée, un univers ou une intention créative 
+                        en une expérience interactive.
+                    </p>
+
+                    <div class="objectif-formation">
+
+                        <p class="surtitre">OBJECTIF - RENTRÉE 2027</p>
+
+                        <h4>ISART Digital - Nice</h4>
+
+                        <p>Game Design &amp; Game Programming</p>
+
+                    </div>
+
+                    <a href="#projets" class="bouton">
+                        Découvrir mes réalisations &rarr;
+                    </a>
+
+                </div>
+
+            </section>
+
+            <section id="contact">
+
+                <p class="surtitre">ÉCHANGEONS ENSEMBLE</p>
+
+                <h2>Contact</h2>
+
+                <div class="presentation-contact">
+
+                    <h3>Une question, un projet ou une opportunité ?</h3>
+
+                    <p>
+                        Je reste disponible pour échanger au sujet de mon parcours,
+                        de mes réalisations et de mon projet professionnel dans le
+                        domaine du jeu vidéo.
+                    </p>
+
+                </div>
+
+                <div class="grille-contact">
+
+                    <!-- ADRESSE MAIL-->
+
+                    <article class="carte-contact">
+
+                        <svg class="icone-contact"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true">
+
+                            <rect x="2" y="4"
+                                  width="20" height="16" rx="2"/>
+
+                            <path d="M2 6 L12 13 L22 6"/>
+                        
+                        </svg>
+
+                        <h3>E-mail</h3>
+
+                        <p>Me contacter directement.</p>
+
+                        <p class="information-contact">
+                            gaetan.roger81@gmail.com
+                        </p>
+
+                        <a href="mailto:gaetan.roger81@gmail.com"
+                            class="lien-contact">
+                            Envoyer un e-mail &rarr;
+                        </a>
+
+                    </article>
+
+                    <!-- LINKEDIN -->
+
+                    <article class="carte-contact">
+
+                        <svg class="icone-contact"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true">
+
+                            <rect x="2" y="2"
+                                  width="20" height="20" rx="2"/>
+
+                            <path d="M7 10 V18"/>
+                            <circle cx="7" cy="6.5" r="0.8"/>
+                            <path d="M12 18 V10"/>
+                            <path d="M12 13 C12 9 18 9 18 13 V18"/>
+                        
+                        </svg>     
+                        
+                        <h3>LinkedIn</h3>
+
+                        <p>Mon réseau professionnel.</p>
+
+                        <p class="information-contact">
+                            Gaétan Roger
+                        </p>
+
+                        <a href="https://www.linkedin.com/in/ga%C3%A9tan-roger-b194162b9/"
+                            class="lien-contact"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Découvrir mon profil &nearr;
+                        </a>
+                            
+                    </article>
+
+                    <!-- CURRICULUM VITAE -->
+
+                    <article class="carte-contact">
+
+                        <svg class="icone-contact"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+
+                            <path d="M14 2 H6
+                                 A2 2 0 0 0 4 4
+                                 V20
+                                 A2 2 0 0 0 6 22
+                                 H18
+                                 A2 2 0 0 0 20 20
+                                 V8 Z"/>
+
+                            <path d="M14 2 V8 H20"/>
+                            <path d="M8 12 H16"/>
+                            <path d="M8 16 H16"/>
+                            
+                        </svg>
+
+                        <h3>Curriculum vitæ </h3>
+
+                        <p>Mon parcours et mes compétences.</p>
+
+                        <p class="information-contact">
+                            Document PDF
+                        </p>
+
+                        <a href="Assets/Documents/CV-Gaetan-Roger.pdf"
+                            class="lien-contact"
+                            download> 
+                            Télécharger mon CV &darr;
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <p class="remerciement-contact">
+                    Merci d'avoir pris le temps de découvrir
+                    mon univers et mes réalisations.
+                </p>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>© 2026 Gaétan Roger</p>
+        </footer>
+    </body>
+</html>

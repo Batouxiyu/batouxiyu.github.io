@@ -1,0 +1,2301 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>La Crypte perdue | Gaétan Roger</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <a href="index.html" class="logo">GAÉTAN ROGER</a>
+                <div class="navigation">
+                    <a href="index.html#apropos">À propos</a>
+                    <a href="index.html#projets">Projets</a>
+                    <a href="index.html#contact">Contact</a>
+                </div>
+            </nav>
+        </header>
+
+    <main>
+
+        <section class="presentation-projet">
+
+            <a href="index.html#projets">← Retour aux projets</a>
+
+            <p class="surtitre">
+                PROJET PERSONNEL · GAME DESIGN · HORREUR COSMIQUE
+            </p>
+
+            <h1>La Crypte perdue</h1>
+
+            <p class="statut-projet">En phase de conception</p>
+
+            <p class="introduction">
+                Conception d'un jeu d'exploration et d'horreur
+                psychologique à la première personne, dans un 
+                univers inspiré de la mythologie Lovecraftienne,
+                où la compréhension de l'environnement et la préservation
+                de la lucidité sont au coeur de l'expérience du joueur.
+            </p>
+
+        </section>
+
+        <section class="contenu-projet">
+
+            <nav class="sommaire-projet" id="sommaire" aria-label="Sommaire du projet">
+
+                <p class="surtitre">LA CRYPTE PERDUE</p>
+
+                <h2>Sommaire</h2>
+
+                <p>
+                    Accéder directement aux différentes parties du projet.
+                </p>
+
+                <ol class="liste-sommaire">
+
+                    <li>
+                        <a href="#presentation">Présentation du projet</a>
+                    </li>
+
+                    <li>
+                        <a href="#intentions">Intentions et piliers de Game Design</a>
+                    </li>
+
+                    <li>
+                        <a href="#univers">Univers et narration</a>
+                    </li>
+
+                    <li>
+                        <a href="#gameplay">Boucle de gameplay</a>
+                    </li>
+
+                    <li>
+                        <a href="#mecaniques">Mécanique principales</a>
+                    </li>
+
+                    <li>
+                        <a href="#enigmes">Conception des énigmes</a>
+                    </li>
+
+                    <li>
+                        <a href="#level-design">Level Design</a>
+                    </li>
+
+                    <li>
+                        <a href="#narration">Structure narrative</a>
+                    </li>
+
+                    <li>
+                        <a href="#direction-artistique">Direction artistique et sonore</a>
+                    </li>
+
+                    <li>
+                        <a href="#defis-techniques">Défis techniques</a>
+                    </li>
+
+                    <li>
+                        <a href="#perspectives">Perspectives de développement</a>
+                    </li>
+
+                    <li>
+                        <a href="#bilan">Bilan personnel</a>
+                    </li>
+                </ol>
+
+            </nav>
+
+            <h2 id="presentation">Présentation du projet</h2>
+
+            <dl class="liste-fonctions">
+
+                <dt>Genre</dt>
+                <dd>Horreur cosmique, exploration et énigmes.</dd>
+
+                <dt>Perspective</dt>
+                <dd>Première personne, environnement 3D.</dd>
+
+                <dt>Mode de jeu</dt>
+                <dd>Solo.</dd>
+
+                <dt>Moteur de jeu envisagé</dt>
+                <dd>Unity - C#.</dd>
+
+                <dt>Inspiration principale</dt>
+                <dd>Le Mythe de Cthulhu et l'univers de H.P. Lovecraft.</dd>
+
+                <dt>État du projet</dt>
+                <dd>Conception narrative, artistique et des mécaniques de gameplay. Développement non commencé.</dd>
+            </dl>
+
+            <h3>Synopsis</h3>
+
+            <p>
+                À la recherche d'un proche disparu, le protagoniste
+                s'aventure dans une forêt abritant l'entrée d'une mystérieuse crypte.
+                Personne ne semble connaître l'origine de ce lieu, et ceux
+                qui ont tenté de l'explorer ne sont jamais revenus.
+            </p>
+
+            <p>
+                À mesure qu'il s'enfonce dans ses profondeurs,
+                les traces laissées par les précédents explorateurs
+                et les incohérences de son environnement l'amènent
+                progressivement à remettre en question ses perceptions.
+            </p>
+
+            <p>
+                Contraint de poursuivre son exploration dans un lieu
+                dont il ne comprend ni les règles ni la nature,
+                le protagoniste devra préserver sa lucidité, 
+                interpréter les indices qui l'entourent et tenter 
+                de retrouver la personne qu'il est venu chercher.
+            </p>
+
+            <h3>Origine et ambition du projet</h3>
+
+            <p>
+                Passionné par la mythologie Lovercraftienne et les univers
+                de science-fiction, j'ai souhaité imaginer une expérience
+                vidéoludique dans laquelle l'horreur ne reposerait pas 
+                principalement sur la peur, mais sur l'incompréhension
+                et le malaise.
+            </p>
+
+            <p>
+                Mon ambition est de confronter le joueur à un environnement qui 
+                dépasse progressivement sa capacité de compréhension, 
+                en remettant en question ses connaissances, ses perceptions et
+                ses repères.
+            </p>
+
+            <p>
+                À travers ce projet, je souhaite également explorer
+                les relations entre la narration, le Game Design, 
+                le Level Design et la programmation, en concevant
+                des mécaniques qui participent directement à
+                l'expérience émotionnelle du joueur.
+            </p>
+
+            <p>
+                La Crypte perdue constitue mon premier projet
+                personnel de conception d'un jeu vidéo original.
+                Actuellement en phase de conception, il représente
+                une base de travail pour un futur développement sous Unity.
+            </p>
+
+            <h2 id="intentions">Intentions et piliers de Game Design</h2>
+
+            <p>
+                L'objectif de La Crypte perdue est de proposer une
+                expérience d'horreur fondée sur le dépassement des capacités
+                de compréhension du joueur. Je souhaite qu'à l'issue de son
+                aventure, celui-ci continue de s'interroger sur les événements
+                vécus et sur la véritable nature des lieux explorés.
+            </p>
+
+            <p>
+                Afin de préserver la cohérence de cette expérience,
+                la conception du jeu s'articule autour de six piliers 
+                fondamentaux.
+            </p>
+
+            <div class="grille-piliers">
+
+                <article class="pilier-design">
+
+                    <span class="numero-pilier">01</span>
+
+                    <h3>Les limites de la compréhension humaine</h3>
+
+                    <p>
+                        Confronter le joueur à un environnement
+                        dont certaines caractéristiques dépassent
+                        les lois et les connaissances humaines.
+                        L'incompréhension doit susciter le malaise
+                        et le questionnement.
+                    </p>
+
+                </article>
+
+                <article class="pilier-design">
+
+                    <span class="numero-pilier">02</span>
+
+                    <h3>Récompenser la curiosité</h3>
+
+                    <p>
+                        Valoriser l'observation, l'exploration et 
+                        l'interprétation des indices. Permettre
+                        au joueur de résoudre certains mystères
+                        tout en préservant une part d'inconnaissable.
+                    </p>
+                </article>
+
+                <article class="pilier-design">
+
+                    <span class="numero-pilier">03</span>
+
+                    <h3>Favoriser la projection du joueur</h3>
+
+                    <p>
+                        Proposer un protagoniste anonyme dont la 
+                        motivation repose sur la recherche d'un 
+                        proche disparu, en laissant au joueur la 
+                        liberté d'imaginer leur relation.
+                    </p>
+                </article>
+
+                <article class="pilier-design">
+
+                    <span class="numero-pilier">04</span>
+
+                    <h3>L'environnement comme source d'horreur</h3>
+
+                    <p>
+                        Exploiter l'immensité architecturale, les
+                        incohérences spatiales et le silence pour
+                        instaurer un sentiment d'oppression sans 
+                        dépendre principalement de menaces physiques 
+                        ou de sursauts.
+                    </p>
+                </article>
+
+                <article class="pilier-design">
+
+                    <span class="numero-pilier">05</span>
+
+                    <h3>Entre dépendance et danger</h3>
+
+                    <p>
+                        Placer le joueur face à des outils 
+                        indispensables à sa progression, mais
+                        susceptibles de représenter une menace.
+                        Chaque utilisation doit pouvoir devenir une 
+                        prise de risque.
+                    </p>
+                </article>
+
+                <article class="pilier-design">
+
+                    <span class="numero-pilier">06</span>
+
+                    <h3>La perte des repères</h3>
+
+                    <p>
+                        Remettre progressivement en question les 
+                        perceptions et les connaissances acquises
+                        par le joueur, tout en lui permettant de 
+                        développer ses propres moyens d'adaptation.
+                    </p>
+                </article>
+            </div>
+
+            <h2 id="univers">Univers et narration</h2>
+
+            <h3>Une cité dissimulée derrière une crypte</h3>
+
+            <p>
+                Ce que les hommes désignent comme une crypte
+                constitue en réalité un accès vers une immense
+                cité appartenant à une autre dimension.
+            </p>
+
+            <p>
+                Inspirée de R'lyeh, cité fictive issue du Mythe de 
+                Cthulhu, cette civilisation non humaine possède une architecture
+                monumentale dont certaines caractéristiques échappent aux
+                lois physiques et géométriques connues.
+            </p>
+
+            <p>
+                L'appellation de crypte résulte de la connaissance
+                limitée que les hommes possèdent de ce lieu.
+                Aucun des explorateurs ayant pénétré dans ses profondeurs
+                n'est revenu pour témoigner de sa véritable nature.
+            </p>
+
+            <h3>Le passage vers une autre dimension</h3>
+
+            <p>
+                La transition entre le monde humain et la cité
+                doit progressivement remettre en question les 
+                connaissances du protagoniste.
+            </p>
+
+            <p>
+                Les équipements qu'il possède au début de 
+                l'aventure deviennent progressivement obsolètes.
+                Sa lampe torche perd notamment en intensité
+                jusqu'à cesser complètement de fonctionner.
+            </p>
+
+            <p>
+                Cette perte des outils familiers constitue
+                l'une des premières manifestations du changement
+                de dimension et contraint le joueur à s'adapter
+                aux nouvelles règles de son environnement.
+            </p>
+
+            <figure class="media-projet">
+
+                <img
+                    src="Assets/Images/crypte-transition.svg"
+                    alt="Schéma du passage entre les deux dimensions"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Représentation conceptuelle du passage dimensionnel.
+                </figcaption>
+
+            </figure>
+
+            <h3>Un protagoniste anonyme</h3>
+
+            <p>
+                Le protagoniste ne possède pas d'identité
+                explicitement définie. Sa principale motivation est
+                de retrouver un proche disparu, dont l'identité
+                et la nature de la relation restent volontairement 
+                indéterminées.
+            </p>
+
+            <p>
+                Ce choix narratif vise à favoriser l'immersion
+                et la projection du joueur, en lui laissant la 
+                possibilité d'imaginer lui-même le lien qui unit les 
+                deux personnages.
+            </p>
+
+            <p>
+                La recherche de cette personne constitue
+                le fil conducteur de l'aventure et la raison 
+                pour laquelle le protagoniste poursuit son exploration
+                malgré les dangers rencontrés.
+            </p>
+
+            <h3>Les traces des précédents explorateurs</h3>
+
+            <p>
+                La narration repose principalement sur l'exploration
+                de l'environnement et la découverte
+                de témoignages laissés par les personnes ayant
+                précédemment pénétré dans la cité.
+            </p>
+
+            <p>
+                Des journaux, des notes, des inscriptions et des symboles permettent au joueur
+                de reconstituer progressivement leurs expériences, leurs
+                découvertes et leur perte de lucidité.
+            </p>
+
+            <p>
+                Certains témoignages peuvent se contredire,
+                notamment concernant la disposition des lieux ou 
+                les phénomènes observés. Le joueur doit alors
+                interpréter ces informations plutôt que les 
+                considérer comme des vérités absolues.
+            </p>
+
+            <p>
+                Parmi ces témoignages se trouvent également des
+                écrits appartenant au proche disparu, sans que leur auteur soit 
+                nécessairement identifiable au moment de leur découverte.
+            </p>
+
+            <div class="grille-temoignages">
+
+                <blockquote class="fragment-journal">
+
+                    <p>
+                        Les dimensions de cet endroit sont
+                        extraordinaires. Je ne comprends pas 
+                        comment une telle construction a pu rester
+                        inconnue aussi longtemps.
+                    </p>
+
+                    <footer>Fragment I - La découverte</footer>
+
+                </blockquote>
+
+                <blockquote class="fragment-journal">
+
+                    <p>
+                        Nous avons emprunté le même passage qu'hier.
+                        Pourtant, il ne nous a pas conduits au même endroit.
+
+                    </p>
+
+                    <footer>Fragment II - L'incompréhension</footer>
+
+                </blockquote>
+
+                <blockquote class="fragment-journal">
+
+                    <p>
+                        Je n'entends plus les pas des autres.
+                        Pourtant, lorsque je m'arrête, quelque 
+                        chose continue de marcher.
+                    </p>
+
+                    <footer>Fragment III - Le doute</footer>
+
+                </blockquote>
+
+            </div>
+
+            <p class="note-conception">
+
+                Exemples de fragments narratifs imaginés 
+                durant la phase de conception du projet.
+
+            </p>
+
+            <h3>Une présence incertaine</h3>
+
+            <p>
+                Initialement perçue comme abandonnée, la cité
+                doit progressivement susciter chez le joueur
+                un sentiment d'observation et d'insécurité.
+            </p>
+
+            <p>
+                Les témoignages des précédents explorateurs,
+                les manifestations sonores et les anomalies
+                de l'environnement alimentent le doute quant
+                à l'existence d'une présence au sein des lieux.
+            </p>
+
+            <p>
+                L'objectif est de maintenir une incertitude
+                entre les phénomènes réellement présents dans la 
+                cité et ceux pouvant résulter de l'altération des 
+                perceptions du protagoniste.
+            </p>
+
+            <p>
+                La nature de cette présence et son éventuelle
+                représentation visuelle constituent encore des axes 
+                de réflexion dans la conception du projet.
+            </p>
+
+            <h2 id="gameplay">Boucle de gameplay</h2>
+
+                <p>
+                    La progression du joueur repose principalement
+                    sur l'acquisition, la conservation et l'interprétation
+                    des connaissances relatives à son environnement.
+                </p>
+
+                <p>
+                    La boucle principale de gameplay s'articule
+                    autour de cinq actions complémentaires, 
+                    accompagnées d'une gestion permanente
+                    de l'état mental du protagoniste.
+                </p>
+
+            <ol class="boucle-gameplay">
+
+                <li class="etape-gameplay">
+                    <span class="numero-etape">01</span>
+                       
+                    <h3>Explorer</h3>
+
+                    <p>
+                            Parcourir la cité et découvrir de 
+                            nouveaux lieux.
+                    </p>
+                </li>
+
+                <li class="etape-gameplay">
+                    <span class="numero-etape">02</span>
+
+                    <h3>Observer</h3>
+
+                    <p>
+                        Identifier les indices, les anomalies
+                        et les éléments de l'environnement.
+                    </p>
+                </li>
+
+                <li class="etape-gameplay">
+                    <span class="numero-etape">03</span>
+
+                    <h3>Consigner</h3>
+
+                    <p>
+                        Conserver les informations et 
+                        cartographier les lieux dans le carnet.
+                    </p>
+                </li>
+
+                <li class="etape-gameplay">
+                    <span class="numero-etape">04</span>
+
+                    <h3>Interpréter</h3>
+
+                    <p>
+                        Établir des liens entre les découvertes
+                        et les témoignages recueillis.
+                    </p>
+                </li>
+
+                <li class="etape-gameplay">
+                    <span class="numero-etape">05</span>
+
+                    <h3>Agir</h3>
+
+                    <p>
+                        Résoudre des énigmes, prendre des décisions
+                        et poursuivre l'exploration.
+                    </p>
+                </li>
+            </ol>
+
+            <div class="retour-boucle">
+                ↺ Reprendre l'exploration
+            </div>
+
+            <div class="facteur-gameplay">
+
+                <h3>Un facteur transversal : la lucidité</h3>
+
+                <p>
+                    L'altération progressive de l'état mental
+                    du protagoniste influence sa perception,
+                    sa compréhension de l'environnement
+                    et ses possibilités de progression.
+                </p>
+            </div>
+
+            <p>
+                Cette boucle se répète tout au long de l'aventure,
+                avec pour objectif final de retrouver le proche disparu.
+            </p>
+
+            <h2 id="mecaniques">Mécaniques principales</h2>
+
+            <p>
+                Les mécaniques de La Crypte perdue sont conçues
+                pour fonctionner conjointement et renforcer
+                les intentions de Game Design du projet.
+            </p>
+
+            <p>
+                La progression repose sur un équilibre entre
+                la nécessité d'explorer, la compréhension de 
+                l'environnement et la préservation de la lucidité
+                du protagoniste. Les outils mis à la disposition
+                du joueur peuvent ainsi constituer à la fois 
+                des ressources et des sources de danger.
+            </p>
+
+            <h3>La lanterne : entre nécessité et menace</h3>
+
+            <p>
+                À la suite du passage vers une autre dimension,
+                la lampe torche du protagoniste perd progressivement
+                en intensité jusqu'à s'éteindre complètement.
+            </p>
+
+            <p>
+                Contraint de poursuivre sa progression dans
+                l'obscurité, le joueur découvre une mystérieuse 
+                lanterne dont la flamme violette semble obéir 
+                à des propriétés inconnues.
+            </p>
+
+            <p>
+                Initialement perçue comme une solution à la disparition
+                de sa source de lumière, cette lanterne devient progressivement
+                indispensable à son exploration de la cité.
+            </p>
+
+            <figure class="media-projet">
+
+                <img
+                    src="Assets/Images/crypte-lanterne.svg"
+                    alt="Schéma des avantages et des dangers de la lanterne"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Le paradoxe de la lanterne : 
+                    entre nécessité, dépendance et danger.
+                </figcaption>
+
+            </figure>
+
+            <div class="grille-materiel">
+
+                <article class="carte-materiel">
+
+                    <h3>Un outil indispensable</h3>
+
+                    <ul>
+                        <li>Éclairer les zones obscures.</li>
+                        <li>Révéler des inscriptions dissimulées.</li>
+                        <li>Identifier certains symboles et indices.</li>
+                        <li>Participer à la résolution des énigmes.</li>
+                        <li>Permettre le marquage de certaines surfaces.</li>
+                    </ul>
+
+                </article>
+
+                <article class="carte-materiel">
+
+                    <h3>Une source de danger</h3>
+
+                    <ul>
+                        <li>Émettre un rayonnement inhabituel.</li>
+                        <li>Attirer les anomalies de la cité.</li>
+                        <li>Favoriser l'altération de la lucidité.</li>
+                        <li>Accroître la dépendance du joueur.</li>
+                        <li>Compromettre certaines possibilités de progression.</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+            <p>
+                Le joueur devient ainsi dépendant d'un outil
+                qui contribue progressivement à sa perte de 
+                lucidité. La lanterne constitue un piège dont
+                il ne comprend pas immédiatement les conséquences.
+            </p>
+
+            <blockquote class="intention-design">
+
+                <p>
+                    &laquo;&nbsp;Le joueur devient dépendant de ce qui 
+                    le rendra fou ou le tuera.&nbsp;&raquo;
+                </p>
+
+            </blockquote>
+
+            <h3>La folie et l'altération des perceptions</h3>
+
+            <p>
+                L'état mental du protagoniste constitue une 
+                variable centrale du gameplay. Son évolution
+                influence progressivement la manière dont
+                le joueur perçoit et comprend la cité.
+            </p>
+
+            <p>
+                Contrairement à un système de santé traditionnel,
+                la perte de lucidité ne doit pas nécessairement 
+                entraîner une défaite immédiate. Elle modifie 
+                l'expérience du joueur et peut influencer
+                l'issue de son aventure.
+            </p>
+
+            <figure class="media-projet">
+
+                <img
+                    src="Assets/Images/crypte-lucidite.svg"
+                    alt="Comparaison d'un même environnement selon trois états de lucidité"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Illustration conceptuelle de la dégradation
+                    progressive des repères architecturaux en 
+                    fonction de la lucidité du joueur.
+                </figcaption>
+
+            </figure>
+
+            <div class="tableau-responsive">
+
+                <table class="tableau-comparatif">
+
+                    <thead>
+
+                        <tr>
+                            <th>Type d'altération</th>
+                            <th>Manifestations envisagées</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Visuelle</td>
+                            <td>Apparition d'anomalies et modification de certains éléments de l'environnement.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Sonore</td>
+                            <td>Murmures, voix, échos incohérents et disparition de certains sons.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Spatiale</td>
+                            <td>Modification des connexions entre les lieux et perte des repères.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Narrative</td>
+                            <td>Modification de certaines situations et influence sur les différentes fins.</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+            </div>
+
+            <h4>La gestion de l'exposition à la flamme</h4>
+
+            <p>
+                Le joueur pourra dissimuler la flamme de sa 
+                lanterne afin de limiter son exposition aux anomalies
+                et de bénéficier de courts moments de répit dans l'obscurité.
+            </p>
+
+            <p>
+                Cependant, cette possibilité soulève une problématique d'équilibrage 
+                : le joueur pourrait exploiter cette mécanique en attendant
+                systématiquement de retrouver sa lucidité avant de poursuivre
+                son exploration.
+            </p>
+
+            <p>
+                Une solution envisagée consiste à rendre l'obscurité
+                progressivement oppressante, afin qu'elle ne constitue 
+                pas un refuge permanent. Le joueur devra ainsi trouver 
+                un équilibre entre son besoin de lumière et les dangers 
+                liés à son utilisation.
+            </p>
+
+            <p>
+                Les conditions de récupération et les conséquences 
+                d'une exposition prolongée à l'obscurité devront être 
+                expérimentées lors du développement du prototype.
+            </p>
+
+            <h3>Le carnet personnel du protagoniste</h3>
+
+            <p>
+                Le joueur dispose d'un carnet lui permettant 
+                de conserver les informations qu'il juge
+                importantes au cours de son exploration.
+            </p>
+
+            <p>
+                Contrairement à un journal de quêtes classique,
+                ce carnet est envisagé comme un outil 
+                personnalisable dont le contenu serait
+                principalement constitué par le joueur lui-même.
+            </p>
+
+            <dl class="liste-fonctions">
+
+                <dt>Prise de notes</dt>
+
+                <dd>
+                    Consigner les observations, les témoignages
+                    et les informations importantes.
+                </dd>
+
+                <dt>Reproduction de symboles</dt>
+                
+                <dd>
+                    Dessiner ou reproduire les inscriptions 
+                    découvertes dans la cité.
+                </dd>
+
+                <dt>Cartographie</dt>
+
+                <dd>
+                    Représenter les lieux explorés et établir
+                    des liens entre les différents espaces.
+                </dd>
+
+                <dt>Interprétation</dt>
+
+                <dd>
+                    Comparer les informations recueillies et 
+                    formuler ses propres hypothèses.
+                </dd>
+
+            </dl>
+
+            <p>
+                L'objectif est de favoriser une participation
+                active du joueur à la compréhension de son environnement,
+                sans lui fournir systématiquement une interprétation des 
+                éléments découverts.
+            </p>
+
+            <h3>Le marquage de l'environnement</h3>
+
+            <p>
+                Face à une architecture dont la compréhension devient
+                progressivement plus complexe, le joueur pourra laisser 
+                ses propres marques sur certaines surfaces de la cité.
+            </p>
+
+            <p>
+                Plusieurs outils de marquage sont envisagés.
+                Leur disponibilité et leurs propriétés 
+                pourraient influencer les décisions du joueur.
+            </p>
+
+            <div class="tableau-responsive">
+
+                <table class="tableau-comparatif">
+
+                    <thead>
+
+                        <tr>
+                            <th>Outil</th>
+                            <th>Avantage envisagé</th>
+                            <th>Contrainte envisagée</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Craie</td>
+                            <td>Marquage rapide.</td>
+                            <td>Quantité limitée.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Feutre</td>
+                            <td>Marques facilement identifiables.</td>
+                            <td>Réserve d'encre limitée.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Pierre</td>
+                            <td>Marquage durable.</td>
+                            <td>Utilisation plus lente.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Flamme de la lanterne</td>
+                            <td>Marquage sans consommable supplémentaire.</td>
+                            <td>Augmentation de la folie.</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p>
+                L'utilisation de la flamme comme outil de 
+                marquage introduit un nouveau compromis : le 
+                joueur peut faciliter son orientation au
+                prix d'une altération supplémentaire de 
+                son état mental.
+            </p>
+
+            <h3>Des mécaniques interdépendantes</h3>
+
+            <div class="grille-mecaniques">
+
+                <article class="mecanique">
+
+                    <h4>La lanterne</h4>
+
+                    <p>Voir et révéler.</p>
+
+                </article>
+
+                <article class="mecanique">
+
+                    <h4>La folie</h4>
+
+                    <p>Douter et s'adapter.</p>
+
+                </article>
+
+                <article class="mecanique">
+
+                    <h4>Le carnet</h4>
+
+                    <p>Comprendre et mémoriser.</p>
+
+                </article>
+
+                <article class="mecanique">
+
+                    <h4>Le marquage</h4>
+
+                    <p>S'orienter et progresser.</p>
+
+                </article>
+
+            </div>
+
+            <p>
+                L'interaction entre ces mécaniques doit 
+                permettre de construire une expérience dans
+                laquelle chaque découverte, chaque décision
+                et chaque prise de risque participe à la 
+                progression du joueur.
+            </p>
+
+            <figure class="media-projet">
+
+                <img
+                    src="Assets/Images/crypte-mecaniques.svg"
+                    alt="Cycle d'intérdépendance entre la lanterne, la lucidité, l'architecture et les décisions du joueur"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Interdépendance des mécaniques principales
+                    et influence des décisions du joueur sur son expérience.
+                </figcaption>
+
+            </figure>
+
+            <h2 id="enigmes">Conception des énigmes</h2>
+
+            <p>
+                Les énigmes de La Crypte perdue reposent 
+                principalement sur l'observation, la 
+                mémoire et l'interprétation de l'environnement.
+            </p>
+
+            <p>
+                Plutôt que de présenter systématiquement une 
+                problématique explicite au joueur, l'objectif est
+                de lui permettre d'identifier lui-même les situations
+                nécessitant une réflexion ou une investigation supplémentaire.
+            </p>
+
+            <p>
+                Certaines découvertes peuvent sembler insignifiantes
+                lors de leur première rencontre, avant de prendre tout leur
+                sens à la suite de nouvelles informations.
+            </p>
+
+            <h3>Étude de cas : la fontaine mystérieuse</h3>
+
+            <p>
+                Au cours de son exploration, le joueur découvre
+                une fontaine dont la structure présente certaines
+                incohérences architecturales. Celle-ci ne contient qu'une 
+                infime quantité d'un liquide inconnu.
+            </p>
+
+            <p>
+                Ne disposant pas d'un récipient adapté, le 
+                protagoniste ne peut pas récupérer ce liquide
+                lors de sa première rencontre avec la fontaine.
+            </p>
+
+            <p>
+                Plus tard dans son aventure, le joueur découvre
+                le témoignage d'un précédent explorateur évoquant
+                une fontaine similaire et les propriétés 
+                inhabituelles de son liquide.
+            </p>
+
+            <blockquote class="fragment-journal">
+
+                <p>
+                    Nous avons découvert une étrange fontaine
+                    au sommet de l'une des tours. Il ne restait
+                    que quelques gouttes de liquide en son centre.
+                    Ceux qui en ont bu semblaient avoir retrouvé la 
+                    raison. Pour un temps, du moins.
+                </p>
+
+                <footer>Fragment de journal - Auteur inconnu</footer>
+
+            </blockquote>
+
+            <p class="note-conception">
+                Exemple de témoignage envisagé pour cette énigme.
+            </p>
+
+            <h4>Cheminement de résolution</h4>
+
+            <ol class="cheminement-enigme">
+
+                <li>
+
+                    <span class="numero-enigme">01</span>
+
+                    <div class="etape-enigme">
+
+                        <h4>Découverte</h4>
+
+                        <p>
+                            Le joueur rencontre la fontaine
+                            sans comprendre son utilité.
+                        </p>
+
+                    </div>
+
+                </li>
+
+                <li>
+
+                    <span class="numero-enigme">02</span>
+
+                    <div class="etape-enigme">
+
+                        <h4>Acquisition d'un indice</h4>
+
+                        <p>
+                            Un témoignage révèle les propriétés du liquide.
+                        </p>
+
+                    </div>
+
+                </li>
+
+                <li>
+
+                    <span class="numero-enigme">03</span>
+
+                    <div class="etape-enigme">
+
+                        <h4>Déduction</h4>
+
+                        <p>
+                            Le joueur établit un lien entre
+                            ses différentes découvertes.
+                        </p>
+
+                    </div>
+
+                </li>
+
+                <li>
+
+                    <span class="numero-enigme">04</span>
+
+                    <div class="etape-enigme">
+
+                        <h4>Recherche</h4>
+
+                        <p>
+                            Il trouve un récipient permettant
+                            de récupérer le liquide.
+                        </p>
+
+                    </div>
+
+                </li>
+
+                <li>
+
+                    <span class="numero-enigme">05</span>
+
+                    <div class="etape-enigme">
+
+                        <h4>Réorientation</h4>
+
+                        <p>
+                            Il tente de retrouver la fontaine 
+                            malgré les anomalies spatiales.
+                        </p>
+
+                    </div>
+
+                </li>
+
+                <li>
+
+                    <span class="numero-enigme">06</span>
+
+                    <div class="etape-enigme">
+
+                        <h4>Récompense</h4>
+
+                        <p>
+                            Il récupère le liquide et peut
+                            restaurer une partie de sa lucidité.
+                        </p>
+
+                    </div>
+
+                </li>
+
+            </ol>
+
+            <h3>Récompenser l'attention du joueur</h3>
+
+            <p>
+                Cette énigme ne repose pas uniquement sur la
+                recherche d'un objet. Elle nécessite également
+                de mémoriser des informations, d'établir des liens
+                entre plusieurs découvertes et de comprendre les propriétés de l'environnement.
+            </p>
+
+            <p>
+                Le carnet personnel et la cartographie peuvent faciliter
+                sa résolution, notamment lorsque l'altération de la lucidité
+                rend les déplacements plus complexes.
+            </p>
+
+            <p>
+                La récupération du liquide constitue une 
+                récompense directement liée à la mécanique de 
+                folie. Elle peut améliorer les chances du joueur d'atteindre
+                une issue plus favorable à son aventure.
+            </p>
+
+            <p>
+                L'objectif est de valoriser les joueurs attentifs
+                et curieux, sans leur garantir pour autant une 
+                compréhension complète des phénomènes rencontrés.
+            </p>
+
+            <blockquote class="intention-design">
+
+                <p>
+                    &laquo;&nbsp;Le joueur peut comprendre à quoi
+                    sert la fontaine sans comprendre ce qu'elle est.&nbsp;&raquo;
+                </p>
+            </blockquote>
+
+            <figure class="media-projet">
+
+                <img
+                    src="Assets/Images/crypte-fontaine.svg"
+                    alt="Cheminement du joueur entre observation, compréhension et résolution de l'énigme de la fontaine"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Cheminement intellectuel attendu du joueur
+                    lors de la résolution de l'énigme de la fontaine.
+                </figcaption>
+
+            </figure>
+
+            <h2 id="level-design">Level Design</h2>
+
+            <p>
+                La conception des espaces de La Crypte perdue
+                repose sur une architecture monumentale dont 
+                certaines caractéristiques échappent aux lois 
+                géométriques et physiques humaines.
+            </p>
+
+            <p>
+                L'environnement ne constitue pas uniquement
+                un espace de déplacement. Il participe
+                directement à la narration, à la création
+                du malaise et à l'altération des repères 
+                du joueur.
+            </p>
+
+            <p>
+                L'un des principaux enjeux du Level Design
+                consiste à créer une désorientation progressive
+                sans compromettre l'intérêt de l'exploration
+                et de la cartographie.
+            </p>
+
+            <h3>Une architecture entre le familier et l'impossible</h3>
+
+            <p>
+                La cité associe des éléments architecturaux
+                reconnaissables à des constructions dont
+                l'organisation spatiale paraît incohérente.
+            </p>
+
+            <p>
+                Certains bâtiments peuvent sembler respecter
+                les lois géométriques humaines lorsqu'ils
+                sont observés depuis un angle particulier,
+                avant de révéler des incohérences lorsque le 
+                joueur change de point de vue.
+            </p>
+
+            <p>
+                Cette approche vise à instaurer un doute progressif.
+                Le joueur pense initialement comprendre son environnement
+                avant de constater les limites de sa compréhension.
+            </p>
+
+            <div class="grille-materiel">
+
+                <article class="carte-materiel">
+
+                    <h3>Des éléments familiers</h3>
+
+                    <ul>
+                        <li>Colonnes et arches.</li>
+                        <li>Escaliers et passerelles.</li>
+                        <li>Tours et édifices monumentaux.</li>
+                        <li>Couloirs et salles de pierre.</li>
+                    </ul>
+
+                </article>
+
+                <article class="carte-materiel">
+
+                    <h3>Des incohérences spatiales</h3>
+
+                    <ul>
+                        <li>Perspectives contradictoires.</li>
+                        <li>Dimensions intérieures incohérentes.</li>
+                        <li>Connexions impossibles entre les lieux.</li>
+                        <li>Structures difficilement représentables.</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+            <h3>Une topologie évolutive</h3>
+
+            <p>
+                L'altération de la lucidité du protagoniste
+                influence progressivement sa capacité à 
+                comprendre l'organisation spatiale de la cité.
+            </p>
+
+            <p>
+                Des lieux précédemment explorés peuvent rester
+                reconnaissables, alors que les connexions permettant de
+                les rejoindre ne correspondent plus aux observations
+                initiales du joueur.
+            </p>
+
+            <p>
+                Plusieurs degrés d'altération spatiale sont 
+                envisagés afin d'introduire progressivement 
+                cette complexité.
+            </p>
+
+            <div class="grille-topologie">
+
+                <figure class="carte-topologie">
+
+                    <h4>Lucidité préservée</h4>
+
+                    <svg class="schema-topologie"
+                        viewBox="0 0 140 140"
+                        role="img"
+                        aria-label="Connexions entre A, B, C et D">
+
+                        <line x1="35" y1="35" x2="105" y2="35"/>
+                        <line x1="105" y1="35" x2="35" y2="105"/>
+                        <line x1="35" y1="105" x2="105" y2="105"/>
+
+                        <rect x="19" y="19" width="32" height="32"/>
+                        <rect x="89" y="19" width="32" height="32"/>
+                        <rect x="19" y="89" width="32" height="32"/>
+                        <rect x="89" y="89" width="32" height="32"/>
+
+                        <text x="35" y="35">A</text>
+                        <text x="105" y="35">B</text>
+                        <text x="35" y="105">C</text>
+                        <text x="105" y="105">D</text> 
+
+                    </svg>
+
+                    <figcaption>
+                        Connexions relativement prévisibles. 
+                    </figcaption>
+
+                </figure>
+
+                <figure class="carte-topologie alteree">
+
+                    <h4>Lucidité altérée</h4>
+
+                    <svg class="schema-topologie"
+                        viewBox="0 0 140 140"
+                        role="img"
+                        aria-label="Modification des connexions entre les salles">
+
+                        <line x1="35" y1="35" x2="105" y2="35"/>
+                        <line x1="105" y1="35" x2="105" y2="105"/>
+                        <line x1="105" y1="105" x2="35" y2="105"/>
+
+                        <rect x="19" y="19" width="32" height="32"/>
+                        <rect x="89" y="19" width="32" height="32"/>
+                        <rect x="19" y="89" width="32" height="32"/>
+                        <rect x="89" y="89" width="32" height="32"/>
+
+                        <text x="35" y="35">A</text>
+                        <text x="105" y="35">B</text>
+                        <text x="35" y="105">C</text>
+                        <text x="105" y="105">D</text>
+
+                    </svg>
+
+                    <figcaption>
+                        Modification de certains itinéraires.
+                    </figcaption>
+
+                </figure>
+
+                <figure class="carte-topologie critique">
+
+                    <h4>Altération critique</h4>
+
+                    <svg class="schema-topologie"
+                        viewBox="0 0 140 140"
+                        role="img"
+                        aria-label="Connexions spatiales formant une boucle">
+
+                        <line x1="35" y1="35" x2="105" y2="105"/>
+                        <line x1="105" y1="105" x2="105" y2="35"/>
+                        <line x1="105" y1="35" x2="35" y2="105"/>
+                        <line x1="35" y1="105" x2="35" y2="35"/>
+
+                        <rect x="19" y="19" width="32" height="32"/>
+                        <rect x="89" y="19" width="32" height="32"/>
+                        <rect x="19" y="89" width="32" height="32"/>
+                        <rect x="89" y="89" width="32" height="32"/>
+
+                        <text x="35" y="35">A</text>
+                        <text x="105" y="35">B</text>
+                        <text x="35" y="105">C</text>
+                        <text x="105" y="105">D</text>
+                    
+                    </svg>
+
+                    <figcaption>
+                        Connexions contradictoires et boucles.
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+            <p class="note-conception">
+                Représentation conceptuelle de l'évolution des
+                connexions entre les lieux.
+            </p>
+
+            <h3>Préserver l'intérêt de la cartographie</h3>
+
+            <p>
+                La modification des connexions spatiales soulève
+                une problématique de conception : une architecture trop
+                imprévisible pourrait rendre les efforts de cartographie
+                du joueur inutiles.
+            </p>
+
+            <p>
+                Afin de préserver l'intérêt de cette mécanique,
+                certains éléments de l'environnement pourraient 
+                constituer des points de repère relativement 
+                stables, malgré l'évolution des itinéraires.
+            </p>
+
+            <div class="grille-materiel">
+
+                <article class="carte-materiel">
+
+                    <h3>Repères relativement stables</h3>
+
+                    <ul>
+                        <li>Monuments caractéristiques.</li>
+                        <li>Symboles et inscriptions.</li>
+                        <li>Salles importantes.</li>
+                        <li>Certains éléments architecturaux.</li>
+                    </ul>
+
+                </article>
+
+                <article class="carte-materiel">
+
+                    <h3>Éléments susceptibles d'évoluer</h3>
+
+                    <ul>
+                        <li>Connexions entre les salles.</li>
+                        <li>Longueur des couloirs.</li>
+                        <li>Disposition des passages.</li>
+                        <li>Itinéraires accessibles.</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+            <p>
+                L'objectif est de contraindre le joueur à 
+                adapter ses connaissances plutôt que de les 
+                rendre systématiquement obsolètes.
+            </p>
+
+            <blockquote class="intention-design">
+
+                <p>
+                    &laquo;&nbsp;La cartographie doit rester utile, 
+                    même lorsqu'elle cesse d'être exacte.&nbsp;&raquo;
+                </p>
+            </blockquote>
+
+            <h2 id="narration">Structure narrative</h2>
+
+            <p>
+                La Crypte perdue repose sur une structure
+                narrative proposant plusieurs dénouements, 
+                influencés par les décisions du joueur et 
+                l'évolution de la lucidité du protagoniste.
+            </p>
+
+            <p>
+                Bien que l'objectif principal reste de retrouver
+                le proche disparu, les conditions dans lesquelles
+                le protagoniste poursuit cette recherche peuvent 
+                profondément modifier l'issue de son aventure.
+            </p>
+
+            <p>
+                Aucun dénouement ne constitue une victoire absolue.
+                Même l'issue la plus favorable doit préserver une 
+                part d'incertitude et de malaise, conformément aux
+                intentions initiales du projet.
+            </p>
+
+            <h3>Les dénouements envisagés</h3>
+
+            <div class="grille-fins">
+
+                <article class="carte-fin espoir">
+
+                    <span class="numero-fin">01</span>
+
+                    <h4>L'espoir</h4>
+
+                    <p class="condition-fin">
+                        Lucidité relativement préservée
+                    </p>
+
+                    <p>
+                        Le protagoniste retrouve son proche.
+                        Ensemble, ils tentent de quitter la cité,
+                        sans certitude de pouvoir y parvenir.
+                    </p>
+                    
+                </article>
+
+                <article class="carte-fin rupture">
+
+                    <span class="numero-fin">02</span>
+
+                    <h4>La rupture</h4>
+
+                    <p class="condition-fin">
+                        Lucidité fortement altérée
+                    </p>
+
+                    <p>
+                        Le protagoniste retrouve son proche, 
+                        mais les retrouvailles se transforment 
+                        en confrontation.
+                    </p>
+
+                </article>
+
+                <article class="carte-fin irreparable">
+
+                    <span class="numero-fin">03</span>
+
+                    <h4>L'irréparable</h4>
+
+                    <p class="condition-fin">
+                        Perte totale de lucidité
+                    </p>
+
+                    <p>
+                        Incapable de distinguer la réalité 
+                        de ses perceptions, le protagoniste
+                        tue la personne qu'il était venu chercher.
+                    </p>
+
+                </article>
+
+                <article class="carte-fin egarement">
+
+                    <span class="numero-fin">04</span>
+
+                    <h4>L'éternel égarement</h4>
+
+                    <p class="condition-fin">
+                        Piège narratif
+                    </p>
+
+                    <p>
+                        Guidé par une mystérieuse voix,
+                        le protagoniste s'enfonce dans une 
+                        partie de la cité dont il ne peut plus
+                        s'échapper.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <p class="note-conception">
+                Les conditions précises d'accès aux différents
+                dénouements devront être définies et équilibrées
+                lors du développement du prototype.
+            </p>
+
+            <h3>L'influence des décisions du joueur</h3>
+
+            <p>
+                L'accès aux différents dénouements ne repose
+                pas exclusivement sur l'évolution de la 
+                lucidité du protagoniste.
+            </p>
+
+            <p>
+                Les découvertes réalisées, l'interprétation
+                des témoignages et les décisions prises au 
+                cours de l'exploration peuvent également
+                influencer l'issue de l'aventure.
+            </p>
+
+            <p>
+                La résolution de l'énigme de la fontaine
+                pourrait notamment permettre au joueur
+                de restaurer une partie de sa lucidité
+                et d'améliorer ses chances d'atteindre un dénouement
+                plus favorable.
+            </p>
+
+            <p>
+                À l'inverse, certains phénomènes pourraient
+                conduire le protagoniste vers des situations
+                irréversibles, indépendamment de son niveau 
+                de lucidité.
+            </p>
+
+            <p>
+                L'objectif est de donner une portée narrative aux
+                mécaniques de gameplay, afin que les connaissances acquises
+                par le joueur et ses décisions puissent avoir de véritables
+                conséquences sur son aventure.
+            </p>
+
+            <h2 id="direction-artistique">Direction artistique et sonore</h2>
+
+            <p>
+                La direction artistique et sonore de 
+                La Crypte perdue vise à renforcer le 
+                sentiment d'insignifiance du protagoniste
+                face à un environnement qui dépasse sa compréhension.
+            </p>
+
+            <p>
+                L'horreur repose principalement sur 
+                l'atmosphère, l'architecture, le silence et
+                l'incertitude, plutôt que sur la confrontation
+                directe avec une menace.
+            </p>
+            
+            <h3>Identité visuelle</h3>
+
+            <p>
+                L'identité visuelle du projet s'inspire
+                de l'horreur cosmique Lovecraftienne, 
+                notamment à travers la monumentalité 
+                des constructions et leurs incohérences
+                architecturales.
+            </p>
+
+            <p>
+                L'échelle des bâtiments doit contribuer
+                à renforcer le sentiment d'insignifiance
+                du protagoniste, tandis que l'obscurité
+                limite sa compréhension de l'environnement.
+            </p>
+
+            <p>
+                La flamme violette de la lanterne constitue
+                un élément visuel central, contrastant avec
+                l'apparence minérale et sombre de la cité.
+            </p>
+
+            <h4>Intentions chromatiques</h4>
+
+            <div class="grille-palette">
+
+                <article class="carte-couleur">
+
+                    <div class="echantillon obscurite"></div>
+
+                    <h4>Obscurité</h4>
+
+                    <p>
+                        Inconnu et perte des repères.
+                    </p>
+
+                </article>
+
+                <article class="carte-couleur">
+
+                    <div class="echantillon pierre-sombre"></div>
+
+                    <h4>Pierre sombre</h4>
+
+                    <p>
+                        Architecture monumentale.
+                    </p>
+
+                </article>
+
+                <article class="carte-couleur">
+
+                    <div class="echantillon pierre-ancienne"></div>
+
+                    <h4>Pierre ancienne</h4>
+
+                    <p>
+                        Vestiges et traces du passé.
+                    </p>
+
+                </article>
+
+                <article class="carte-couleur">
+
+                    <div class="echantillon lumiere"></div>
+
+                    <h4>Lumière résiduelle</h4>
+
+                    <p>
+                        Éléments familiers et lisibles.
+                    </p>
+
+                </article>
+
+                <article class="carte-couleur">
+
+                    <div class="echantillon flamme"></div>
+
+                    <h4>Flamme violette</h4>
+
+                    <p>
+                        Anomalies et phénomènes inconnus.
+                    </p>
+
+                </article>
+
+            </div>
+
+                <p class="note-conception">
+                    Palette chromatique indicative, susceptible
+                    d'évoluer au cours du développement.
+                </p>
+
+            
+
+            <h3>Le silence comme outil narratif</h3>
+
+            <p>
+                La direction sonore privilégie une absence 
+                de musique omniprésente afin de renforcer
+                le sentiment d'isolement du protagoniste
+                et le poids de l'environnement.
+            </p>
+
+            <p>
+                Le silence doit permettre au joueur de 
+                porter davantage attention aux sons 
+                produits par ses déplacements et aux
+                manifestations inhabituelles de la cité.
+            </p>
+
+            <p>
+                L'apparition progressive de phénomènes
+                sonores doit contribuer à remettre en 
+                question sa perception de l'environnement
+                et à renforcer l'incertitude concernant la 
+                présence d'autres entités.
+            </p>
+
+            <dl class="liste-fonctions">
+
+                <dt>Le silence</dt>
+
+                <dd>
+                    Renforcer l'isolement et la sensation
+                    d'immensité de la cité.
+                </dd>
+
+                <dt>Les sons du protagoniste</dt>
+
+                <dd>
+                    Les déplacements, la respiration et les
+                    interactions avec l'environnement
+                    constituent des repères familiers.
+                </dd>
+
+                <dt>Les sons environnementaux</dt>
+
+                <dd>
+                    Les échos et les bruits lointains
+                    participent à la perception des dimensions
+                    de l'environnement.
+                </dd>
+
+                <dt>Les anomalies sonores</dt>
+
+                <dd>
+                    Les murmures, les voix et les sons
+                    dont l'origine reste indéterminée 
+                    renforcent progressivement le doute du joueur.
+                </dd>
+
+            </dl>
+
+            <p>
+                L'objectif est de donner une importance
+                particulière à chaque manifestation sonore,
+                en évitant une stimulation permanente
+                susceptible d'atténuer son impact.
+            </p>
+
+            <h2 id="defis-techniques">Défis techniques</h2>
+
+            <p>
+                La conception de La Crypte perdue soulève
+                plusieurs problématiques techniques liées
+                à l'interaction entre ses différentes
+                mécaniques de gameplay.
+            </p>
+
+            <p>Le développement du projet sous Unity
+                nécessitera notamment la création de systèmes
+                capables de communiquer entre eux et de modifier
+                dynamiquement l'expérience du joueur.
+            </p>
+
+            <p>
+                Les solutions présentées ci-dessous constituent
+                des pistes de réflexion qui devront être expérimentées
+                et validées lors du développement des premiers prototypes.
+            </p>
+
+            <h3>Organisation des systèmes de jeu</h3>
+
+            <p>
+                Une architecture modulaire est envisagée
+                afin de séparer les responsabilités des différents
+                systèmes de jeu et de faciliter leur développement,
+                leur maintenance et leurs interactions.
+            </p>
+
+            <div class="tableau-responsive">
+
+                <table class="tableau-comparatif">
+
+                    <thead>
+
+                        <tr>
+                            <th>Système</th>
+                            <th>Responsabilité envisagée</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Contrôle du joueur</td>
+                            <td>Gestion des déplacements et de la caméra à la première personne.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Interaction</td>
+                            <td>Gestion des interactions avec les objets et l'environnement.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Lanterne</td>
+                            <td>Gestion de l'éclairage, de la dissimulation de la flamme et de l'exposition aux anomalies.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Lucidité</td>
+                            <td>Gestion de l'évolution de l'état mental du protagoniste.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Topologie</td>
+                            <td>Modification des connexions entre les différents espaces.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Carnet personnel</td>
+                            <td>Conservation des notes, des dessins et des cartes du joueur.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Anomalies</td>
+                            <td>Déclenchement des manifestations visuelles et sonores.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Narration</td>
+                            <td>Gestion des événements narratifs et des conditions d'accès aux différents dénouements.</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p>
+                Cette séparation doit permettre de développer 
+                et de tester progressivement chaque système
+                avant de mettre en place leurs interactions.
+            </p>
+
+            <figure class="media-projet">
+
+                <img
+                    src="Assets/Images/crypte-systemes.svg"
+                    alt="Architecture logicielle envisagée autour du SanityManager"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Représentation partielle de l'architecture
+                    logicielle envisagée pour la gestion et la 
+                    communication des systèmes de jeu.
+                </figcaption>
+
+            </figure>
+
+            <h3>Principales problématiques techniques</h3>
+
+            <div class="grille-materiel">
+
+                <article class="carte-materiel">
+
+                    <h3>Gestion dynamique de la lucidité</h3>
+
+                    <h4>Problématique</h4>
+
+                    <p>
+                        Faire évoluer l'état mental du protagoniste
+                        et transmettre ses modifications aux différents
+                        systèmes concernés.
+                    </p>
+
+                    <h4>Piste technique</h4>
+
+                    <p>
+                        Utiliser une variable centralisée,
+                        des seuils d'altération et un système 
+                        d'événements en C#.
+                    </p>
+
+                </article>
+
+                <article class="carte-materiel">
+
+                    <h3>Architecture et connexions spatiales</h3>
+
+                    <h4>Problématique</h4>
+
+                    <p>
+                        Modifier les itinéraires accessibles
+                        sans rendre la progression impossible
+                        ni compromettre l'intérêt de la cartographie.
+                    </p>
+
+                    <h4>Piste technique</h4>
+
+                    <p>
+                        Concevoir des espaces modulaires dont les 
+                        connexions peuvent évoluer selon l'état du 
+                        joueur.
+                    </p>
+
+                </article>
+
+                <article class="carte-materiel">
+
+                    <h3>Carnet interactif et persistance</h3>
+
+                    <h4>Problématique</h4>
+
+                    <p>
+                        Permettre au joueur de rédiger, dessiner
+                        et cartographier librement, tout en conservant 
+                        ses créations.
+                    </p>
+
+                    <h4>Piste technique</h4>
+
+                    <p>
+                        Exploiter les outils d'interface de Unity, les
+                        textures modifiables et la sérialisation des données.
+                    </p>
+
+                </article>
+
+                <article class="carte-materiel">
+
+                    <h3>Éclairage et anomalies</h3>
+
+                    <h4>Problématique</h4>
+
+                    <p>
+                        Utiliser la lanterne pour révéler certaines
+                        informations et influencer les manifestations 
+                        de la cité.
+                    </p>
+
+                    <h4>Piste technique</h4>
+
+                    <p>
+                        Combiner un éclairage dynamique, des matériaux
+                        spécifiques et des systèmes de déclenchement conditionnel.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <figure class="media-projet">
+
+                <img
+                    src="Assets/Images/crypte-evenements.svg"
+                    alt="Organigramme du déclenchement d'un événement lors du franchissement d'un seuil de lucidité"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Exemple de communication événementielle
+                    entre les systèmes de jeu lors du franchissmenet
+                    d'un seuil de lucidité.
+                </figcaption>
+
+            </figure>
+
+            <h3>Équilibrage et validation des mécaniques</h3>
+
+            <p>
+                L'interdépendance des systèmes nécessite
+                une attention particulière à leur équilibrage.
+                Chaque mécanique doit renforcer l'expérience
+                recherchée sans introduire de frustration excessive
+                ou de situation bloquant définitivement la progression 
+                du joueur.
+            </p>
+
+            <ul>
+                <li>
+                    Préserver l'intérêt de l'exploration malgré 
+                    les risques liés à la lanterne.
+                </li>
+
+                <li>
+                    Éviter que l'obscurité constitue un moyen
+                    systématique de restaurer sa lucidité.
+                </li>
+
+                <li>
+                    Maintenir l'utilité de la cartographie
+                    malgré les modifications spatiales.
+                </li>
+
+                <li>
+                    Garantir l'accessibilité des éléments 
+                    indispensables à la progression.
+                </li>
+
+                <li>
+                    Équilibrer les conditions d'accès 
+                    aux différents dénouements.
+                </li>
+            </ul>
+
+            <p>
+                La réalisation de prototypes et de tests permettra
+                d'évaluer progressivement la faisabilité et la pertinence
+                de ces choix de conception.
+            </p>
+
+            <h2 id="perspectives">Perspectives de développement</h2>
+
+            <p>
+                La Crypte perdue se trouve actuellement
+                en phase de conception. Les différentes
+                mécaniques présentées constituent les fondations
+                du projet, mais nécessitent encore une validation
+                technique et ludique.
+            </p>
+
+            <p>
+                Le développement serait abordé de manière
+                progressive, en privilégiant la réalisation 
+                de prototypes fonctionnels avant la production 
+                d'un environnement complet.
+            </p>
+
+            <h3>Feuille de route prévisionnelle</h3>
+
+            <div class="grille-materiel">
+
+                <article class="carte-materiel">
+
+                    <h3>01 - Fondations techniques</h3>
+
+                    <ul>
+                        <li>Contrôle du joueur.</li>
+                        <li>Caméra à la première personne.</li>
+                        <li>Système d'interaction.</li>
+                        <li>Création d'un environnement de test.</li>
+                    </ul>
+
+                </article>
+
+                <article class="carte-materiel">
+
+                    <h3>02 - Mécaniques centrales</h3>
+
+                    <ul>
+                        <li>Fonctionnement de la lanterne.</li>
+                        <li>Gestion de la lucidité.</li>
+                        <li>Dissimulation de la flamme.</li>
+                        <li>Premières manifestations anormales.</li>
+                    </ul>
+
+                </article>
+
+                <article class="carte-materiel">
+
+                    <h3>03 - Expérimentation spatiale</h3>
+
+                    <ul>
+                        <li>Création d'espaces modulaires.</li>
+                        <li>Modification des connexions spatiales.</li>
+                        <li>Expérimentation des anomalies architecturales.</li>
+                        <li>Validation des possibilités de progression.</li>
+                    </ul>
+
+                </article>
+
+                <article class="carte-materiel">
+
+                    <h3>04 - Exploration et énigmes</h3>
+
+                    <ul>
+                        <li>Développement du carnet interactif.</li>
+                        <li>Intégration des témoignages.</li>
+                        <li>Système de marquage des surfaces.</li>
+                        <li>Prototypage de l'énigme de la fontaine.</li>
+                    </ul>
+
+                </article>
+
+                <article class="carte-materiel">
+
+                    <h3>05 - Narration et ambiance</h3>
+
+                    <ul>
+                        <li>Intégration des événements narratifs.</li>
+                        <li>Expérimentation de la direction artistique.</li>
+                        <li>Création de l'ambiance sonore.</li>
+                        <li>Prototypage des différents dénouements.</li>
+                    </ul>
+
+                </article>
+
+                <article class="carte-materiel">
+
+                    <h3>06 - Tests et itérations</h3>
+
+                    <ul>
+                        <li>Organisation de tests auprès de joueurs.</li>
+                        <li>Équilibrage des mécaniques.</li>
+                        <li>Identification des problèmes techniques.</li>
+                        <li>Amélioration de l'expérience globale.</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+            <p class="note-conception">
+                Cette feuille de route constitue une première
+                organisation du développement, susceptible
+                d'évoluer selon les résultats des expérimentations.
+            </p>
+
+            <h3>Objectifs du premier prototype</h3>
+
+            <p>
+                Le premier prototype serait volontairement
+                limité à un environnement constitué de 
+                quelques salles et couloirs, réalisés à 
+                partir de formes géométriques simples.
+            </p>
+
+            <p>
+                Cette approche, appelée Greyboxing, permettrait
+                de concentrer les efforts sur la validation des mécaniques
+                avant la production des éléments artistiques.
+            </p>
+
+            <div class="grille-materiel">
+
+                <article class="carte-materiel">
+
+                    <h3>Fonctionnalités prioritaires</h3>
+
+                    <ul>
+                        <li>Déplacements à la première personne.</li>
+                        <li>Interactions avec l'environnement.</li>
+                        <li>Utilisation de la lanterne.</li>
+                        <li>Évolution de la lucidité.</li>
+                        <li>Déclenchement d'une première anomalie.</li>
+                    </ul>
+
+                </article>
+
+                <article class="carte-materiel">
+
+                    <h3>Fonctionnalités reportées</h3>
+
+                    <ul>
+                        <li>Modélisation complète de la cité.</li>
+                        <li>Carnet interactif avancé.</li>
+                        <li>Architecture complexe et évolutive.</li>
+                        <li>Direction artistique définitive.</li>
+                        <li>Intégration des quatre dénouements.</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+            <figure class="media-projet">
+
+                <img
+                    src="Assets/Images/crypte-prototype.svg"
+                    alt="Représentation des périmètres successifs du prototype initial jusqu'au projet complet"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Évolution progressive du périmètre de développement,
+                    du premier prototype fonctionnel au projet complet.
+                </figcaption>
+                
+            </figure>
+
+            <p>
+                L'objectif de ce prototype serait de déterminer
+                si l'interaction entre la lanterne, la lucidité et les
+                anomalies permet de créer une première expérience
+                cohérente avec les intentions de Game Design.
+            </p>
+
+            <h2 id="bilan">Bilan personnel</h2>
+
+            <p>
+                La Crypte perdue représente mon premier
+                projet personnel de conception d'un jeu vidéo,
+                indépendamment des exercices et des tutoriels que
+                j'ai suivis jusqu'à présent.
+            </p>
+
+            <p>
+                Ce projet me permet d'explorer la relation entre
+                la narration, les mécaniques de gameplay, le 
+                Level Design et les émotions que je souhaite
+                transmettre au joueur.
+            </p>
+
+            <p>
+                Je suis conscient que La Crypte perdue
+                représente un projet particulièrement
+                ambitieux au regard de mon niveau actuel 
+                en développement de jeux vidéo.
+            </p>
+
+            <p>
+                Les mécaniques que j'ai imaginées soulèvent 
+                de nombreuses problématiques techniques et
+                créatives auxquelles je n'ai encore jamais 
+                été confronté. Certaines nécessiteront l'acquisition
+                de nouvelles connaissances et de compétences que je ne
+                maîtrise pas encore.
+            </p>
+
+            <p>
+                La conception de ce projet m'a notamment
+                permis de prendre conscience de l'importance
+                de l'équilibrage, de la faisabilité technique
+                et de l'interdépendance des systèmes de jeu.
+            </p>
+
+            <p>
+                C'est pourquoi je souhaite aborder son
+                développement de manière progressive,
+                en commençant par des prototypes de taille
+                réduite afin d'expérimenter, d'apprendre
+                et de confronter mes idées à la réalité
+                du développement.
+            </p>
+
+            <p>
+                Je considère ainsi La Crypte perdue non 
+                seulement comme un projet créatif, mais également
+                comme un projet d'apprentissage à long terme.
+            </p>
+
+            <p>
+                À travers ce projet, je souhaite progressivement
+                développer ma capacité à transformer une intention
+                créative en une expérience interactive, tout en 
+                approfondissant mes compétences en Game Design
+                et en programmation.
+            </p>
+
+            <p class="note-projet">
+                Les schémas conceptuels et techniques de cette page
+                ont été réalisés avec l'assistance d'une intelligence
+                artificielle afin de représenter mes choix de conception.
+                Ils illustrent des mécaniques et des systèmes envisagés,
+                et non des fonctionnalités déjà implémentées.
+            </p>
+
+
+            <div class="navigation-projet">
+
+                <a href="index.html#projets" class="bouton">
+                    &larr; Retour aux projets
+                </a>
+
+                <a href="#sommaire" class="bouton">
+                    &uarr; Retour au sommaire
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+        <footer>
+            <p>© 2026 Gaétan Roger</p>
+        </footer>
+
+    </body>
+</html>

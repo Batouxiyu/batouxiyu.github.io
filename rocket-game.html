@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rocket Game | Gaétan Roger</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <a href="index.html" class="logo">GAÉTAN ROGER</a>
+                <div class="navigation">
+                    <a href="index.html#apropos">À propos</a>
+                    <a href="index.html#projets">Projets</a>
+                    <a href="index.html#contact">Contact</a>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="presentation-projet">
+                <a href="index.html#projets">← Retour aux projets</a>
+                <p class="surtitre">UNITY . C#</p>
+                <h1>Rocket Game</h1>
+                <p class="statut-projet">Projet personnalisé terminé.</p>
+                <p class="introduction">Un jeu 2D dans lequel le joueur contrôle un vaisseau spatial et doit éviter des obstacles mobiles le plus longtemps possible.</p>
+                <figure class="media-projet">
+                    <video controls preload="metadata"
+                        poster="Assets/Images/Sceenshotmidgame.png">
+                    
+                        <source 
+                                src="Assets/Videos/ClipvideoPortfolio.mp4"
+                                type="video/mp4"
+                        >
+                        Votre navigateur ne prend pas en charge la vidéo.
+
+                    </video>
+
+                    <figcaption>
+                        Démonstration du gameplay de Rocket Game.
+                    </figcaption>
+
+                </figure>
+            </section>
+
+            <section class="contenu-projet">
+                <h2>Présentation du projet</h2>
+
+                <p>
+                    Rocket Game est un jeu 2D réalisé en suivant un tutoriel officiel Unity. Le joueur contrôle un vaisseau spatial à l'aide de sa souris et doit éviter des obstacles mobiles.
+                </p>
+
+                <div class="galerie-projet">
+                    <figure class="media-projet">
+                        <img 
+                            src="Assets/Images/Sceenshotmidgame.png"
+                            alt="Capture d'écran du jeu Rocket Game"
+                        >
+                        <figcaption>
+                            Durant la partie.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="media-projet">
+                        <img 
+                            src="Assets/Images/Screenshotendgame.png"
+                            alt="Écran de fin de partie avec le score"
+                        >
+                        <figcaption>
+                            Écran de fin de partie.
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <h2>Mes contributions personnelles</h2>
+
+                <h3>Personnalisation des effets visuels</h3>
+
+                <p>
+                    Ne trouvant pas l'effet d'explosion initial suffisamment satisfaisant,
+                    j'ai décidé de créer plusieurs effets de particules de couleurs différentes.
+                    J'ai notamment ajusté leurs proportions afin d'obtenir un rendu correspondant davantage à mes attentes.
+                </p>
+
+                <p>
+                    Pour déclencher ces différents effets lors de la destruction du vaisseau,
+                    j'ai utilisé un tableau de prefabs et une boucle foreach, 
+                    permettant d'éviter la répétition du code et de faciliter l'ajout de nouveaux effets.
+                </p>
+
+                <figure class="media-projet">
+                    <video controls autoplay loop muted playsinline>
+                        <source
+                            src="Assets/Videos/Clipvideoexplosion.mp4"
+                            type="video/mp4"
+                        >
+                        Votre navigateur ne prend pas en charge la vidéo.
+
+                    </video>
+                    <figcaption>
+                        Démonstration de mon explosion multicolore.
+                    </figcaption>
+                </figure>
+
+                <h4>
+                    Déclenchement des effets de particules
+                </h4>
+
+                <pre class="extrait-code"><code>
+if (explosionPrefabs != null)
+{
+    foreach (GameObject prefab in explosionPrefabs)
+    {
+        if (prefab != null)
+        {
+            Instantiate(prefab, transform.position, 
+                        Quaternion.identity);
+        }
+    }
+ }
+                </code></pre>
+
+                <p>
+                    Cette boucle permet de parcourir l'ensemble des prefabs
+                    renseignés dans le tableau et de les instancier à la position
+                    du vaisseau lors d'une collision.
+                </p>
+
+
+
+                <h3>Animation du meilleur score</h3>
+
+                <p>
+                    Dans le cadre d'un défi facultatif proposé à la fin du tutoriel,
+                    j'ai travaillé sur une animation destinée à mettre en valeur un nouveau record.
+                    Aucun exemple de code n'était fourni pour cette fonctionnalité.
+                </p>
+
+                <p>
+                    J'ai utilisé les fonctions Mathf.PingPong() et Color.Lerp()
+                    afin de créer une transition répétée 
+                    entre la couleur initiale du texte et le jaune.
+                </p>
+
+                <p>
+                    Pour aborder ce défi, je me suis appuyé sur une intelligence artificielle
+                    comme outil technique et d'apprentissage. À partir des pistes et des extraits de code proposés,
+                    j'ai expérimenté différentes solutions et adapté le code en fonction des résultats obtenus.
+                </p>
+
+                <p>
+                    J'ai également demandé des explications détaillées de chaque instruction utilisée
+                    afin de comprendre leur fonctionnement et de pouvoir réutiliser ces connaissances dans de futurs projets.
+                </p>
+
+
+                <h2>Compétences acquises</h2>
+                <ul>
+                    <li>Programmation en C#</li>
+                    <li>Manipulation des prefabs</li>
+                    <li>Utilisation des systèmes de particules</li>
+                    <li>Recherche et résolution de problèmes</li>
+                </ul>
+
+                <a href="index.html#projets" class="bouton">← Retour aux projets</a>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 Gaétan Roger</p>
+        </footer>
+
+    </body>
+</html>

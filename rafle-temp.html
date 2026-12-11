@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>RafleTempSensorBis | Gaétan Roger</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <a href="index.html" class="logo">GAÉTAN ROGER</a>
+
+                <div class="navigation">
+                    <a href="index.html#apropos">À propos</a>
+                    <a href="index.html#projets">Projets</a>
+                    <a href="index.html#contact">Contact</a>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="presentation-projet">
+                <a href="index.html#projets">← Retour aux projets</a>
+                <p class="surtitre">ESP32 . C++ . BLE</p>
+                <h1>RafleTemp<wbr>SensorBis</h1>
+                <p class="statut-projet">Prototype fonctionnel.</p>
+                <p class="introduction">Développement d'un prototype de communication sans fil destiné à un système de surveillance de la température des rafles de maïs stockées dans les silos.</p>
+
+            </section>
+
+            <section class="contenu-projet">
+
+                <h2>Contexte et objectifs</h2>
+
+                <p>
+                    Le stockage des rafles de maïs dans des silos présente un risque d'échauffement pouvant entraîner un incendie.
+                </p>
+
+                <p>
+                    L'objectif de ce projet était de concevoir un système capable de surveiller leur température et de transmettre les mesures à distance, tout en limitant sa consommation énergétique.
+                </p>
+
+                <h2>Mon rôle au sein de l'équipe</h2>
+
+                <p>
+                    Dans le cadre de ce projet collectif, j'étais responsable de la partie communication.
+                    Ma mission consistait à rechercher une technologie adaptée aux contraintes du projet, à comprendre 
+                    son fonctionnement et à développer une solution de communication entre plusieurs appareils.
+                </p>
+
+                <h2>Contraintes techniques</h2>
+
+                <ul>
+                    <li>Communication sans fil</li>
+                    <li>Faible consommation énergétique</li>
+                    <li>Transmission de petites trames de données</li>
+                    <li>Communication entre plusieurs appareils</li>
+                    <li>Environnement industriel et poussiéreux</li>
+                    <li>Résistance à des températures élevées</li>
+                </ul>
+
+                <h2>Recherches et choix technologiques</h2>
+
+                <p>
+                    Avant de commencer le développement, j'ai étudié plusieurs technologies
+                    de communication sans fil afin de déterminer laquelle répondait le mieux 
+                    aux contraintes du cahier des charges.
+                </p>
+
+                <div class="tableau-responsive">
+                    <table class="tableau-comparatif">
+                        <thead>
+                            <tr>
+                                <th>Critères</th>
+                                <th>LoRa</th>
+                                <th>WiFi</th>
+                                <th>BLE</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th>Portée</th>
+                                <td>2 à 15 km</td>
+                                <td>30 à 100 m</td>
+                                <td>10 à 50 m</td>
+                            </tr>
+
+                            <tr>
+                                <th>Consommation énergétique</th>
+                                <td>Très faible</td>
+                                <td>Plus élevée</td>
+                                <td>Très faible</td>
+                            </tr>
+
+                            <tr>
+                                <th>Coût de mise en oeuvre</th>
+                                <td>Moyen à élevé</td>
+                                <td>Faible</td>
+                                <td>Faible</td>
+                            </tr>
+
+                            <tr>
+                                <th>Choix final</th>
+                                <td>Non retenu</td>
+                                <td>Non retenu</td>
+                                <td class="choix-retenu">Retenu</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Le Bluetooth Low Energy a été retenu pour sa faible consommation énergétique, son débit suffisant pour les données à transmettre et sa compatibilité avec les cartes ESP32-C3
+                </p>
+
+                <p>
+                    Cette technologie permettait également d'envisager une utilisation sur le terrain sans dépendre d'une infrastructure WiFi.
+                </p>
+
+
+                <h2>Matériel et outils utilisés</h2>
+
+                <div class="grille-materiel">
+                    <article class="carte-materiel">
+                        <h3>Matériel électronique</h3>
+
+                        <h4>ESP32-C3-DevKitC-02</h4>
+                        <p>
+                            Carte de développement intégrant les technologies 
+                            WiFi et Bluetooth Low Energy, utilisée pour développer et tester les communications.
+                        </p>
+
+                        <h4>LED intégrée</h4>
+                        <p>
+                            Utilisée comme indicateur visuel lors des différentes
+                            étapes de fonctionnement du programme et pour faciliter le débogage.
+                        </p>
+                    </article>
+
+                    <article class="carte-materiel">
+                        <h3>Outils de développement</h3>
+
+                        <h4>Visual Studio Code et PlatformIO</h4>
+                        <p>
+                            Environnement de développement utilisé pour programmer 
+                            les cartes ESP32 en C++.
+                        </p>
+
+                        <h4>NimBLE-Arduino</h4>
+                        <p>
+                            Bibliothèque utilisée pour développer les communications Bluetooth Low Energy.
+                        </p>
+
+                        <h4>Adafruit NeoPixel</h4>
+                        <p>
+                            Bibliothèque permettant de contrôler la LED de la carte de développement.
+                        </p>
+
+                        <h4>nRF Connect</h4>
+                        <p>
+                            Application mobile utilisée pour analyser et tester les 
+                            communications Bluetooth Low Energy.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="galerie-projet">
+
+                    <figure class="media-projet">
+
+                        <img src="Assets/Images/rafle-temp-esp32.png"
+                             alt="ESP32 avec une LED rouge">
+
+                        <figcaption>
+                            LED rouge : aucun client connecté.
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="media-projet">
+
+                        <img src="Assets/Images/rafle-temp-esp32-connecte.png"
+                             alt="ESP32 avec une LED verte">
+
+                        <figcaption>
+                            LED verte : connexion établie avec un client.
+                        </figcaption>
+
+                    </figure>
+                </div>
+
+                <h2>Développement du prototype</h2>
+
+                <h3>Architecture initialement envisagée</h3>
+
+                <p>
+                    Le cahier des charges prévoyait une communication reposant
+                    sur une technologie de réseau maillée (Bluetooth Mesh).
+                </p>
+
+                <p>
+                    N'ayant aucune expérience dans la programmation Bluetooth,
+                    j'ai choisi de commencer par étudier et développer une communication BLE classique 
+                    entre un client et un serveur.
+                </p>
+
+                <p>
+                    Mon objectif était de comprendre suffisamment cette technologie pour être capable de l'utiliser;
+                    mais également d'expliquer son fonctionnement aux autres membres de mon équipe.
+                </p>
+
+                <h3>Fonctionnement du prototype</h3>
+
+                <p>
+                    Pour développer mon prototype, j'ai utilisé deux cartes ESP32-C3,
+                    chacune possédant un rôle différent.
+                </p>
+
+                <div class="grille-materiel">
+
+                    <article class="carte-materiel">
+
+                        <h3>Serveur BLE</h3>
+
+                        <ul>
+                            <li>Signaler sa présence aux appareils environnants.</li>
+                            <li>Accueillir les connexions des clients.</li>
+                            <li>Mettre à disposition un service et une caractéristique.</li>
+                            <li>Autoriser la lecture et l'écriture de données</li>
+                        </ul>
+                    </article>
+
+                    <article class="carte-materiel">
+
+                        <h3>Client BLE</h3>
+
+                        <ul>
+                            <li>Scanner les appareils Bluetooth environnants.</li>
+                            <li>Identifier le serveur recherché.</li>
+                            <li>Se connecter et échanger des données.</li>
+                            <li>Se déconnecter pour permettre d'autres connexions.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <figure class="media-projet media-vertical">
+
+                    <img src="Assets/Images/rafle-temp-sequence.png"
+                         alt="Diagramme de séquence des communications BLE">
+                    
+                    <figcaption>
+                        Diagramme de séquence réalisé lors de la 
+                        conception des communications entre le client et le serveur BLE.
+                    </figcaption>
+
+                </figure>
+
+                <h3>Organisation du programme client</h3>
+
+                <p>
+                    Afin d'améliorer la lisibilité de mon programme et de préparer 
+                    la création d'une machine d'état, j'ai organisé le fonctionnement 
+                    du client autour de trois fonctions principales.
+                </p>
+
+                <dl class="liste-fonctions">
+
+                    <dt><code>connectToServer()</code></dt>
+
+                    <dd>
+                        Création ou réutilisation d'un client, 
+                        configuration des paramètres de connexion
+                        et connexion au serveur.
+                    </dd>
+
+                    <dt><code>useServer()</code></dt>
+
+                    <dd>
+                        Recherche du service et de la caractéristique, 
+                        lecture de la valeur existante, écriture d'une 
+                        nouvelle valeur et vérification de cette dernière.
+                    </dd>
+
+                    <dt><code>disconnectFromServer</code></dt>
+
+                    <dd>
+                        Déconnexion du client afin de 
+                        permettre à d'autres appareils de se connecter.
+                    </dd>
+
+                </dl>
+
+                <h3>Tests de communication</h3>
+
+                <p>
+                    Pour vérifier le fonctionnement de serveur BLE,
+                    j'ai notamment utilisé l'application nRF Connect.
+                    Celle-ci m'a permis d'identifier le service F00D 
+                    et sa caractéristique C0CA, puis de tester la lecture
+                    et l'écriture de valeurs.
+                </p>
+
+                <p>
+                    Ces essais ont permis de vérifier les échanges 
+                    de données de test avant l'intégration des véritables
+                    mesures des capteurs.
+                </p>
+
+                <div class="galerie-projet">
+
+                    <figure class="media-projet media-vertical">
+                        <img src="Assets/Images/rafle-temp-lecture.png"
+                             alt="Lecture de la valeur Burger avec nRF Connect">
+
+                        <figcaption>
+                            Lecture de la valeur initiale "Burger".
+                        </figcaption>
+                    </figure>
+
+                    <figure class="media-projet media-vertical">
+
+                        <img src="Assets/Images/rafle-temp-ecriture.png"
+                             alt="Écriture de la valeur Chocolat avec nRF Connect">
+
+                        <figcaption>
+                            Écriture et vérification de la nouvelle valeur "Chocolat".
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <h2>Extraits de code</h2>
+
+                <h3>Création du service BLE</h3>
+
+                <p>
+                    Les extraits suivants présentent différentes étapes du développement
+                    de mon prototype de communication Bluetooth Low Energy.
+                </p>
+
+                <p>
+                    Le développement s'appuie sur les exemples de la
+                    bibliothèque NimBLE-Arduino, crées par H2zero,
+                    que j'ai étudiés et adaptés aux besoins du projet.
+                </p>
+
+                <p>
+                    Le serveur met à disposition un service identifié
+                    par l'UUID F00D, contenant une caractéristique identifiée
+                    pat l'UUID C0CA. Cette caractéristique permet notamment la lecture et l'écriture de données.
+                </p>
+
+                <pre class="extrait-code"><code>
+NimBLEService *pFoodService = pServer->createService("F00D");
+
+NimBLECharacteristic *pFoodCharacteristic = 
+    pFoodService->createCharacteristic("C0CA",
+        NIMBLE_PROPERTY::READ |
+        NIMBLE_PROPERTY::WRITE |
+        NIMBLE_PROPERTY::READ_ENC |
+        NIMBLE_PROPERTY::WRITE_ENC |
+        NIMBLE_PROPERTY::NOTIFY);
+                    </code></pre>
+
+                <p>
+                    Les propriétés de la caractéristique définissent
+                    les opérations autorisées pour les appareils clients, 
+                    ainsi que les conditions de sécurité associées.
+                </p>
+
+                <h3>Gestion des indicateurs lumineux</h3>
+
+                <p>
+                    Afin de faciliter les tests de communication,
+                    j'ai utilisé la LED intégrée à l'ESP32-C3 comme
+                    indicateur visuel.
+                </p>
+
+                <p>
+                    Lorsqu'un client écrit une nouvelle valeur dans
+                    la caractéristique du serveur, la fonction 
+                    onWrite() est automatiquement appelée.
+                    La donnée reçue est affichée dans le moniteur
+                    série et la LED s'allume pendant une seconde.
+                </p>
+
+                <pre class="extrait-code"><code>
+void onWrite(NimBLECharacteristic *pCharacteristic, NimBLEConnInfo &amp;connInfo) override
+                    {
+                        Serial.printf("%s\n", pCharacteristic->getValue().c_str());
+                        
+                        pixel.setPixelColor(0,25,25,25);
+                        pixel.setBrightness(10);
+                        pixel.show();
+                        delay(1000);
+
+                        pixel.setPixelColor(0,0,0,0);
+                        pixel.show();
+                    }
+                </code></pre>
+
+                <p>
+                    Cette fonctionnalité permet de visualiser 
+                    directement la réception d'une donnée sans 
+                    avoir à consulter systématiquement le moniteur série.
+                </p>
+
+                <h3>Échange de données entre le client et le serveur</h3>
+
+                <p>
+                    La fonction ROGERClient_useServer() permet au client
+                    d'accéder au service et à la caractéristique du serveur
+                    afin d'effectuer différentes opérations de communication.
+                </p>
+
+                <p>
+                    L'extrait suivant présente la recherche du service F00D 
+                    et de sa caractéristique C0CA, ainsi que la lecture et 
+                    l'écriture d'une donnée.
+                </p>
+
+                <pre class="extrait-code"><code>
+pSvc = pClient->getService("F00D");
+
+if (pSvc)
+{
+    pChr = pSvc->getCharacteristic("C0CA");
+}
+
+if (pChr)
+{
+    if (pChr->canRead())
+    {
+        Serial.printf("%s Value: %s\n",
+            pChr->getUUID().toString().c_str(),
+            pChr->readValue().c_str());
+    }
+
+    if(pChr->canWrite())
+    {
+        if (pChr->writeValue(frame))
+        {
+            Serial.printf("Wrote new value to: %s\n",
+                pChr->getUUID().toString().c_str());
+        }
+        else
+        {
+            problem = true;
+        }
+    }
+}</code></pre>
+
+                <p>
+                    Les différentes vérifications permettent de 
+                    contrôler la disponibilité du service et de 
+                    sa caractéristique, ainsi que les opérations 
+                    autorisées avant de procéder à un échange.
+                </p>
+
+                <h3>Organisation du programme en machine d'états</h3>
+
+                <p>
+                    Afin de structurer le cycle de communication du client,
+                    j'ai expériment la mise en place d'une machine d'état.
+                </p>
+
+                <p>
+                    Cette approche consiste à diviser le fonctionnement
+                    du programme en plusieurs états, chacun correspondant
+                    à une étape précise de la communication.
+                </p>
+
+                <pre class="extrait-code"><code>            
+enum StateCommunication
+{
+    INIT,
+    CONNECT,
+    SEND,
+    DISCONNECT,
+    RECONNECT,
+    RESEND,
+    REDISCONNECT,
+};
+
+StateCommunication stateCommunication = INIT;</code></pre>
+
+                <p>
+                    Le cycle principal repose sur quatre états : 
+                    l'initialisation, la connexion, l'envoi des données 
+                    et la déconnexion.
+                </p>
+
+                <p>
+                    Les trois états supplémentaires ont été envisagés
+                    pour expérimenter des opérations de reconnexion et de retransmission.
+                </p>
+
+                <p>
+                    Cette organisation constitue une première approche
+                    de l'automatisation du cycle de communication.
+                    Sa validation et sa fiabilisation restent toutefois à confirmer.
+                </p>
+
+                <h2>Difficultés rencontrées</h2>
+
+                <h3>Découverte de la technologie</h3>
+
+                <p>
+                    N'ayant jamais développé de communication Bluetooth auparavant,
+                    j'ai consacré une partie importante du projet à comprendre cette technologie,
+                    ses différentes variantes et son fonctionnement.
+                </p>
+
+                <h3>Développement du client BLE</h3>
+
+                <p>
+                    Les trois premières versions de mon programme client
+                    n'étaient pas fonctionnelles. Malgré plusieurs tentatives de débogage
+                    et des recherches dans la documentation, je ne parvenais 
+                    pas à identifier l'origine du problème.
+                </p>
+
+                <p>
+                    J'ai finalement découvert que la création du client avait été mise en commentaire
+                    lors de précédents tests, empêchant ainsi son fonctionnement.
+                </p>
+
+                <h3>Recherche et adaptation de solutions.</h3>
+
+                <p>
+                    Pour avancer dans mon développement, j'ai consulté les exemples de programmes mis à 
+                    disposition sur GitHub par le créateur de la bibliothèque NimBLE-Arduino.
+                </p>
+
+                <p>
+                    J'ai adapaté ces programmes aux besoins du projet,
+                    notamment en modifiant les paramètres de communication,
+                    en ajoutant des indicateurs lumineux et en réorganisant 
+                    le code en plusieurs fonctions.
+                </p>
+
+                <p>
+                    J'ai également utilisé une intelligence artificielle 
+                    comme outil d'assistance lors de mes premières étapes
+                    de programmation.
+                </p>
+
+                <h2>Résultats et limites du projet</h2>
+
+                <p>
+                   À l'issue de ce projet, j'ai obtenu un prototype
+                   fonctionnel permettant d'établir une communication
+                   Bluetooth Low Energy entre un client et un serveur. 
+                </p>
+
+                <div class="grille-materiel">
+
+                    <article class="carte-materiel">
+
+                        <h3>Résultats obtenus</h3>
+
+                        <ul>
+                            <li>Création d'un serveur BLE fonctionnel.</li>
+                            <li>Création d'un client BLE fonctionnel.</li>
+                            <li>Établissement d'une connexion sans fil.</li>
+                            <li>Relecture des données après écriture.</li>
+                            <li>Utilisation de la LED comme indicateur visuel.</li>
+                            <li>Structuration du programme client en bibliothèque.</li>
+                            <li>Implémentation d'une première machine d'état.</li>
+                        </ul>
+
+                    </article>
+
+                    <article class="carte-materiel">
+
+                        <h3>Objectifs restant à atteindre</h3>
+
+                        <ul>
+                            <li>Mise en place d'un véritable réseau maillé.</li>
+                            <li>Validation et fiabilisation de la machine d'état.</li>
+                            <li>Finalisation de l'intégration de la bibliothèque au projet collectif.</li>
+                            <li>Intégration des données réelles des capteurs.</li>
+                        </ul>
+
+                    </article>
+                </div>
+
+                <p>
+                    Bien que le prototype ne réponde pas entièrement 
+                    au cahier des charges initial, ce projet m'a permis
+                    d'acquérir les connaissances nécessaires pour comprendre et développer
+                    des communications BLE.
+                </p>
+
+                <p>
+                    Avec les connaissances acquises durant ce projet,
+                    je pourrais aujourd'hui consacrer davantage de temps
+                    à l'étude et à la mise en oeuvre du Bluetooth Mesh.
+                </p>
+
+                <h2>Compétences acquises</h2>
+
+                <div class="grille-materiel">
+
+                    <article class="carte-materiel">
+
+                        <h3>Compétences techniques</h3>
+
+                        <ul>
+                            <li>Programmation en C++.</li>
+                            <li>Programmation de systèmes embarqués.</li>
+                            <li>Communication Bluetooth Low Energy.</li>
+                            <li>Utilisation de bibliothèques externes.</li>
+                            <li>Lecture de documentation technique.</li>
+                            <li>Débogage et tests de communication.</li>
+                            <li>Structuration du code en fonctions.</li>
+                        </ul>
+                    </article>
+
+                    <article class="carte-materiel">
+
+                        <h3>Compétences transversales</h3>
+                        
+                        <ul>
+                            <li>Travail en équipe.</li>
+                            <li>Autonomie dans l'apprentissage.</li>
+                            <li>Recherche et analyse de solutions.</li>
+                            <li>Persévérance face aux difficultés.</li>
+                            <li>Adaptation à une technologie inconnue.</li>
+                            <li>Vulgarisation de concepts techniques.</li>
+                        </ul>
+
+                    </article>
+                </div>
+
+                <p>
+                    Ce projet a joué un rôle important dans mon orientation
+                    professionnelle. Il m'a permis de découvrir mon intérêt 
+                    pour la programmation, la recherche de solutions et l'expérimentation.
+                </p>
+
+                <p>
+                    Ces expériences ont contribué à mon envie de poursuivre
+                    dans le développement informatique en l'associant
+                    à ma passion pour les jeux vidéo.
+                </p>
+
+                <a  href="index.html#projets" class="bouton">← Retour aux projets</a>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>© 2026 Gaétan Roger</p>
+        </footer>
+
+    </body>
+
+</html>

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Roll a Ball | Gaétan Roger</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">GAÉTAN ROGER</a>
+
+            <div class="navigation">
+                <a href="index.html#apropos">À propos</a>
+                <a href="index.html#projets">Projets</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="presentation-projet">
+
+            <a href="index.html#projets">← Retour aux projets</a>
+
+            <p class="surtitre">UNITY · C# · 3D</p>
+
+            <h1>Roll a Ball</h1>
+
+            <p class="statut-projet">Projet d'apprentissage</p>
+
+            <p class="introduction">
+                Découverte du développement de jeux vidéo
+                en trois dimensions avec Unity et initiation
+                à la programmation en C#.
+            </p>
+
+        </section>
+
+        <section class="contenu-projet">
+
+            <h2>Présentation du projet</h2>
+
+            <p>
+                Roll a Ball est mon premier projet réalisé avec Unity.
+                Il s'agit d'un projet d'apprentissage guidé, réalisé
+                en suivant un tutoriel officiel du moteur de jeu.
+            </p>
+
+            <p>
+                L'objectif de ce projet était de découvrir
+                l'environnement de développement Unity, de comprendre
+                le fonctionnement d'une scène en 3D et de me familiariser avec 
+                la programmation en C#.
+            </p>
+
+            <h2>Principe du jeu</h2>
+
+            <p>
+                Le joueur contrôle une balle dans un environnement
+                en trois dimensions. Son objectif est de collecter
+                l'ensemble des objets présents sur le terrain tout en 
+                évitant un ennemi.
+            </p>
+
+            <p>
+                Chaque objet collecté augmente le score du joueur.
+                La partie est remportée lorsque tous les objets
+                ont été récupérés.
+            </p>
+
+            <figure class="media-projet">
+
+                <video controls preload="metadata">
+                    <source src="Assets/Videos/Roll-a-ball-gameplay.mp4" type="video/mp4">
+                    Votre navigateur ne prend pas en charge cette vidéo.
+                </video>
+
+                <figcaption>
+                    Démonstration du gameplay de Roll a Ball.
+                </figcaption>
+
+            </figure>
+
+            <h2>Aperçu du jeu</h2>
+
+            <figure class="media-projet">
+
+                <img src="Assets/Images/Roll-a-ball-start.png" alt="Capture d'écran du jeu Roll a Ball">
+
+                <figcaption>
+                    Capture d'écran du jeu Roll a Ball.
+                </figcaption>
+
+            </figure>
+
+            <div class="galerie-projet">
+
+                <figure class="media-projet">
+
+                    <img src="Assets/Images/Roll-a-ball-mid.png" alt="Partie en cours avec plusieurs objets collectés">
+
+                    <figcaption>
+
+                        Collecte des objets et évolution du score.
+
+                    </figcaption>
+
+                </figure>
+
+                <figure class="media-projet">
+
+                    <img src="Assets/Images/Roll-a-ball-end.png" alt="Écran de victoire de Roll a Ball">
+                    
+                    <figcaption>
+
+                        Écran de victoire de Roll a Ball après la collecte des objets.
+
+                    </figcaption>
+
+                </figure>
+            </div>
+
+            <h2>Fonctionnalités réalisées</h2>
+
+            <p>
+                Ce premier projet m'a permis de découvrir plusieurs
+                fonctionnalités fondamentales du développement de jeux vidéo en 3D.
+            </p>
+
+            <div class="grille-materiel">
+
+                <div class="carte-materiel">
+
+                    <h3>Contrôle du joueur</h3>
+
+                    <ul>
+                        <li>Déplacement de la balle.</li>
+                        <li>Gestion des commandes.</li>
+                        <li>Utilisation de la physique.</li>
+                    </ul>
+
+                </div>
+
+                <div class="carte-materiel">
+
+                    <h3>Environnement 3D</h3>
+
+                    <ul>
+                        <li>Création du terrain.</li>
+                        <li>Placement des obstacles.</li>
+                        <li>Suivi du joueur par la caméra.</li>
+                    </ul>
+
+                </div>
+
+                <div class="carte-materiel">
+
+                    <h3>Mécaniques de jeu</h3>
+
+                    <ul>
+                        <li>Collecte des objets.</li>
+                        <li>Gestion des collisions.</li>
+                        <li>Présence d'un ennemi.</li>
+                    </ul>
+
+                </div>
+
+                <div class="carte-materiel">
+
+                    <h3>Interface utilisateur</h3>
+
+                    <ul>
+                        <li>Affichage du score.</li>
+                        <li>Affichage de la victoire et de la défaite.</li>
+                        <li>Actualisation du compteur.</li>
+                    </ul>
+
+                </div>
+            </div>
+
+            <h2>Extraits de code</h2>
+
+            <p>
+                Les extraits suivants présentent différentes mécaniques
+                de jeu implémentées en C# dans le cadre du tutoriel
+                officiel Roll a Ball de Unity.
+            </p>
+
+            <h3>Déplacement du joueur</h3>
+
+            <p>
+                Le système de déplacement utilise le nouveau système 
+                d'entrées de Unity pour récupérer les commandes du joueur
+                et les convertir en un vecteur de déplacement dans un environnement
+                en trois dimensions.
+            </p>
+
+            <pre class="extrait-code"><code>
+
+void OnMove(InputValue movementValue)
+{
+    Vector2 movementVector = movementValue.Get&lt;Vector2&gt;();
+
+    movementX = movementVector.x;
+    movementY = movementVector.y;
+
+} 
+
+void FixedUpdate()
+{
+    Vector3 movementVector = new Vector3(movementX, 0.0f, movementY);
+
+    rb.AddForce(movementVector * speed);
+}</code></pre>
+
+
+            <p>
+                Le déplacement est réalisé en appliquant une force
+                au composant Rigidbody de la balle. L'utilisation
+                de FixedUpdate() permet de synchroniser cette action avec les étapes de simulation
+                du moteur physique.
+            </p>
+
+            <h3>Collecte des objets</h3>
+
+            <p>
+                La collecte des objets repose sur l'utilisation de Colliders configurés en Trigger.
+                Lorsqu'une interaction est détectée, le programme vérifie
+                le Tag de l'objet rencontré.
+            </p>
+            
+            <pre class="extrait-code"><code>
+void OnTriggerEnter(Collider other)
+{
+    if (other.gameObject.CompareTag("PickUp"))
+    {
+        other.gameObject.SetActive(false);
+
+        count = count + 1;
+
+        SetCountText();
+    }
+}</code></pre>
+
+            <p>
+                Lorsqu'un objet à collecter est identifié,
+                celui-ci est désactivé, le compteur est incrémenté
+                et l'interface utilisateur est actualisée.
+            </p>
+
+            <h3>Gestion de la victoire et de la défaite</h3>
+
+            <p>
+                Le programme vérifie les conditions de victoire
+                et de défaite en fonction des actions du joueur
+                et de ses interactions avec l'environnement.
+            </p>
+
+            <h4>Condition de victoire</h4>
+
+            <pre class="extrait-code"><code>
+void SetCountText()
+{
+    countText.text = "Count: " + count.ToString();
+
+    if (count &gt;= 9)
+    {
+        winTextObject.SetActive(true);
+
+        Destroy(GameObject.FindGameObjectWithTag("Enemy"));
+    }
+}</code></pre>
+
+            <p>
+                Lorsque les neuf objets présents sur le terrain
+                ont été collectés, le message de victoire apparaît
+                et l'ennemi est supprimé de la scène.
+            </p>
+
+            <h4>Condition de défaite</h4>
+
+            <pre class="extrait-code"><code>
+
+private void OnCollisionEnter(Collision collision)
+{
+    if (collision.gameObject.CompareTag("Enemy"))
+    {
+        Destroy(gameObject);
+
+        winTextObject.gameObject.SetActive(true);
+
+        winTextObject.GetComponent&lt;TextMeshProUGUI&gt;().text = "Game Over !";
+
+    }
+}</code></pre>
+
+            <p>
+                Lorsqu'une collision avec l'ennemi est détectée,
+                le joueur est supprimé de la scène et le message
+                de défaite est affiché. Le même élément d'interface
+                est ainsi utilisé pour présenter les deux issues
+                possibles de la partie.
+            </p>
+
+            <h2>Compétences acquises</h2>
+
+            <p>
+                La réalisation de ce premier projet m'a permis d'acquérir
+                les bases nécessaires à la création d'un jeu vidéo avec Unity
+                et à la programmation de ses différentes mécaniques.
+            </p>
+
+            <div class="grille-materiel">
+
+                <div class="carte-materiel">
+
+                    <h3>Utilisation de Unity</h3>
+
+                    <ul>
+                        <li>Création d'une scène 3D.</li>
+                        <li>Gestion des GameObjects.</li>
+                        <li>Utilisation des composants.</li>
+                        <li>Découverte du moteur physique.</li>
+                        <li>Création d'une interface utilisateur.</li>
+                        <li>Utilisation des Tags et des Triggers.</li>
+                    </ul>
+                </div>
+
+                <div class="carte-materiel">
+
+                    <h3>Programmation en C#</h3>
+
+                    <ul>
+                        <li>Déclaration de variables.</li>
+                        <li>Création et utilisation de méthodes.</li>
+                        <li>Structures conditionnelles.</li>
+                        <li>Manipulation de vecteurs.</li>
+                        <li>Programmation événementielle.</li>
+                        <li>Interaction entre scripts et composants.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2>Bilan personnel</h2>
+
+            <p>
+                La réalisation de Roll a Ball représente une étape
+                importante dans ma découverte du développement de 
+                jeux vidéo.
+            </p>
+
+            <p>
+                Habitué à découvrir des jeux conçus par d'autres,
+                j'ai ressenti une réelle satisfaction en voyant
+                fonctionner un jeu dont j'avais moi-même construit
+                l'environnement, placé les obstacles, configuré
+                la caméra et programmé les différentes mécaniques.
+            </p>
+
+            <p>
+                Bien que cette réalisation ait été guidée par un 
+                tutoriel, elle m'a permis de découvrir concrètement
+                le processus de création d'un jeu vidéo et de ne 
+                plus être uniquement spectateur ou joueur, mais
+                également acteur de sa réalisation.
+            </p>
+
+            <p>
+                Cette première expérience m'a donné envie de 
+                poursuivre mon apprentissage d'Unity et de découvrir
+                progressivement de nouvelles mécaniques de jeu.
+            </p>
+
+            <a href="index.html#projets" class="bouton">
+                ← Retour aux projets
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Gaétan Roger</p>
+    </footer>
+
+</body>
+
+</html>

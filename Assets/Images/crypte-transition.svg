@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img">
+<title>Le passage dimensionnel</title>
+<desc>Une forêt familière et une cité inconnue reliées par une porte dimensionnelle.</desc>
+<rect width="600" height="300" fill="#10151b"/>
+<rect x="20" y="20" width="270" height="230" rx="8" fill="#19232b" stroke="#34434b"/>
+<rect x="310" y="20" width="270" height="230" rx="8" fill="#201a2c" stroke="#59446f"/>
+<g font-family="Georgia, serif" text-anchor="middle" font-size="16" letter-spacing="1">
+<text x="155" y="50" fill="#b49b73">MONDE HUMAIN</text>
+<text x="445" y="50" fill="#a68dbd">DIMENSION INCONNUE</text>
+</g>
+<!-- Forêt -->
+<g transform="translate(65,0)">
+<rect x="-4" y="151" width="8" height="40" fill="#77776f"/>
+<path d="M-25 155 L0 105 L25 155 Z M-20 130 L0 85 L20 130 Z" fill="#34434b" stroke="#65766e"/>
+</g>
+<g transform="translate(125,15)">
+<rect x="-4" y="151" width="8" height="40" fill="#77776f"/>
+<path d="M-25 155 L0 105 L25 155 Z M-20 130 L0 85 L20 130 Z" fill="#34434b" stroke="#65766e"/>
+</g>
+<g transform="translate(185,0)">
+<rect x="-4" y="151" width="8" height="40" fill="#77776f"/>
+<path d="M-25 155 L0 105 L25 155 Z M-20 130 L0 85 L20 130 Z" fill="#34434b" stroke="#65766e"/>
+</g>
+<g transform="translate(235,15)">
+<rect x="-4" y="151" width="8" height="40" fill="#77776f"/>
+<path d="M-25 155 L0 105 L25 155 Z M-20 130 L0 85 L20 130 Z" fill="#34434b" stroke="#65766e"/>
+</g>
+<!-- Cité -->
+<g fill="#34383e" stroke="#77776f" stroke-width="1.5">
+<path d="M352 190 V110 H380 V190 Z M410 190 V75 H445 V190 Z M480 190 V95 H520 V190 Z M535 190 V120 H555 V190 Z"/>
+<path d="M365 115 L430 65 L505 110 L430 145 Z M380 160 H480 V175 H380 Z"/>
+</g>
+<!-- Passage -->
+<path d="M267 205 V120 Q300 65 333 120 V205 Z" fill="#10151b" stroke="#b49b73" stroke-width="3"/>
+<path d="M279 205 V125 Q300 85 321 125 V205 Z" fill="#30263e" stroke="#9461ce" stroke-width="2"/>
+<path d="M220 215 H380" stroke="#a68dbd" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<path d="M370 209 L380 215 L370 221" fill="none" stroke="#a68dbd" stroke-width="2"/>
+<g font-family="Georgia, serif" text-anchor="middle" font-size="15" fill="#a9b5bf">
+<text x="155" y="235">La forêt</text><text x="445" y="235">La cité</text>
+<text x="300" y="280" font-size="16" fill="#b49b73">Le passage dimensionnel</text>
+</g>
+</svg>
